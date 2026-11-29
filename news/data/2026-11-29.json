@@ -1,602 +1,700 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-28T21:36:51.378Z",
+  "updatedAt": "2026-11-29T05:57:43.457Z",
   "headline": "今日 17 个真实新闻板块已更新：科技、AI、财经、股市、黄金、国际、局势、社会、体育、娱乐等",
   "categories": {
     "hotsearch": [
       {
-        "time": "05:36",
-        "title": "我军45架艘次军机舰船位台岛周边活动",
-        "summary": "热度 9,320,633 · 今日头条热榜第 1 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 9320633,
-        "rank": 1,
-        "url": "https://www.toutiao.com/trending/7713080906977886746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713080906977886746%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%88%91%E5%86%9B45%E6%9E%B6%E8%89%98%E6%AC%A1%E5%86%9B%E6%9C%BA%E8%88%B0%E8%88%B9%E4%BD%8D%E5%8F%B0%E5%B2%9B%E5%91%A8%E8%BE%B9%E6%B4%BB%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7713080906977886746"
-      },
-      {
-        "time": "05:36",
-        "title": "52人摘橘仅留10元警方提级办理",
-        "summary": "热度 8,433,658 · 今日头条热榜第 2 名 · recentProgress · 抓取于 05:36",
+        "time": "13:57",
+        "title": "日本前首相为日本侵略历史道歉",
+        "summary": "热度 10,545,965 · 今日头条热榜第 1 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜",
-          "recentProgress"
+          "new"
         ],
-        "heat": 8433658,
+        "heat": 10545965,
+        "rank": 1,
+        "url": "https://www.toutiao.com/trending/7713061497224855606/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713061497224855606%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%89%8D%E9%A6%96%E7%9B%B8%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89%22%7D&rank=&style_id=40132&topic_id=7713061497224855606"
+      },
+      {
+        "time": "13:57",
+        "title": "国乒夺混团世界杯开门红",
+        "summary": "热度 9,542,384 · 今日头条热榜第 2 名 · hot · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜",
+          "hot"
+        ],
+        "heat": 9542384,
         "rank": 2,
-        "url": "https://www.toutiao.com/trending/7712644569263079478/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712644569263079478%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2252%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E8%AD%A6%E6%96%B9%E6%8F%90%E7%BA%A7%E5%8A%9E%E7%90%86%22%7D&rank=&style_id=40132&topic_id=7712644569263079478"
+        "url": "https://www.toutiao.com/trending/7713447433992146468/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713447433992146468%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%B9%92%E5%A4%BA%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%BC%80%E9%97%A8%E7%BA%A2%22%7D&rank=&style_id=40132&topic_id=7713447433992146468"
       },
       {
-        "time": "05:36",
-        "title": "“冰雪+”释放消费热动能",
-        "summary": "热度 7,631,089 · 今日头条热榜第 3 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "外国观众眼中的高交会：真的太酷了",
+        "summary": "热度 8,634,306 · 今日头条热榜第 3 名 · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜"
         ],
-        "heat": 7631089,
+        "heat": 8634306,
         "rank": 3,
-        "url": "https://www.toutiao.com/trending/7712846324189708298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712846324189708298%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%86%B0%E9%9B%AA%2B%E2%80%9D%E9%87%8A%E6%94%BE%E6%B6%88%E8%B4%B9%E7%83%AD%E5%8A%A8%E8%83%BD%22%7D&rank=&style_id=40132&topic_id=7712846324189708298"
+        "url": "https://www.toutiao.com/article/7713362397422961195"
       },
       {
-        "time": "05:36",
-        "title": "英语科目何去何从",
-        "summary": "热度 6,904,895 · 今日头条热榜第 4 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "从空间站舷窗看地球好有临场感",
+        "summary": "热度 7,812,643 · 今日头条热榜第 4 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "new"
         ],
-        "heat": 6904895,
+        "heat": 7812643,
         "rank": 4,
-        "url": "https://www.toutiao.com/trending/7713171423593775625/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713171423593775625%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E8%AF%AD%E7%A7%91%E7%9B%AE%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%22%7D&rank=&style_id=40132&topic_id=7713171423593775625"
+        "url": "https://www.toutiao.com/trending/7712835844688068646/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712835844688068646%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%8E%E7%A9%BA%E9%97%B4%E7%AB%99%E8%88%B7%E7%AA%97%E7%9C%8B%E5%9C%B0%E7%90%83%E5%A5%BD%E6%9C%89%E4%B8%B4%E5%9C%BA%E6%84%9F%22%7D&rank=&style_id=40132&topic_id=7712835844688068646"
       },
       {
-        "time": "05:36",
-        "title": "陈吉宁等被查 中纪委发声",
-        "summary": "热度 6,247,807 · 今日头条热榜第 5 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "开舱手苏黎明将迎神二十三乘组回家",
+        "summary": "热度 7,069,172 · 今日头条热榜第 5 名 · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜"
         ],
-        "heat": 6247807,
+        "heat": 7069172,
         "rank": 5,
-        "url": "https://www.toutiao.com/trending/7713020164392485426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713020164392485426%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%99%88%E5%90%89%E5%AE%81%E7%AD%89%E8%A2%AB%E6%9F%A5+%E4%B8%AD%E7%BA%AA%E5%A7%94%E5%8F%91%E5%A3%B0%22%7D&rank=&style_id=40132&topic_id=7713020164392485426"
+        "url": "https://www.toutiao.com/trending/7713394887157334578/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713394887157334578%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BC%80%E8%88%B1%E6%89%8B%E8%8B%8F%E9%BB%8E%E6%98%8E%E5%B0%86%E8%BF%8E%E7%A5%9E%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B9%98%E7%BB%84%E5%9B%9E%E5%AE%B6%22%7D&rank=&style_id=40132&topic_id=7713394887157334578"
       },
       {
-        "time": "05:36",
-        "title": "霍启山娜然宣布恋情",
-        "summary": "热度 5,653,250 · 今日头条热榜第 6 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "火箭狂胜残阵76人",
+        "summary": "热度 6,396,451 · 今日头条热榜第 6 名 · hot · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "hot"
         ],
-        "heat": 5653250,
+        "heat": 6396451,
         "rank": 6,
-        "url": "https://www.toutiao.com/trending/7713196524175983131/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713196524175983131%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%22%7D&rank=&style_id=40132&topic_id=7713196524175983131"
+        "url": "https://www.toutiao.com/trending/7713435480771005993/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713435480771005993%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%81%AB%E7%AE%AD%E7%8B%82%E8%83%9C%E6%AE%8B%E9%98%B576%E4%BA%BA%22%7D&rank=&style_id=40132&topic_id=7713435480771005993"
       },
       {
-        "time": "05:36",
-        "title": "揭露“水房”里的罪恶勾当",
-        "summary": "热度 5,115,272 · 今日头条热榜第 7 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "国民党“废除非核家园公投”通过",
+        "summary": "热度 5,787,748 · 今日头条热榜第 7 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "new"
         ],
-        "heat": 5115272,
+        "heat": 5787748,
         "rank": 7,
-        "url": "https://www.toutiao.com/trending/7713057027656106534/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713057027656106534%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%8F%AD%E9%9C%B2%E2%80%9C%E6%B0%B4%E6%88%BF%E2%80%9D%E9%87%8C%E7%9A%84%E7%BD%AA%E6%81%B6%E5%8B%BE%E5%BD%93%22%7D&rank=&style_id=40132&topic_id=7713057027656106534"
+        "url": "https://www.toutiao.com/trending/7713193776373744178/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713193776373744178%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E6%B0%91%E5%85%9A%E2%80%9C%E5%BA%9F%E9%99%A4%E9%9D%9E%E6%A0%B8%E5%AE%B6%E5%9B%AD%E5%85%AC%E6%8A%95%E2%80%9D%E9%80%9A%E8%BF%87%22%7D&rank=&style_id=40132&topic_id=7713193776373744178"
       },
       {
-        "time": "05:36",
-        "title": "专家提醒冰箱里的肉别再泡水化冻",
-        "summary": "热度 4,628,489 · 今日头条热榜第 8 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "巴基斯坦航天员返回后会做什么",
+        "summary": "热度 5,236,971 · 今日头条热榜第 8 名 · hot · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "hot"
         ],
-        "heat": 4628489,
+        "heat": 5236971,
         "rank": 8,
-        "url": "https://www.toutiao.com/trending/7712928095406146074/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712928095406146074%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%E5%86%B0%E7%AE%B1%E9%87%8C%E7%9A%84%E8%82%89%E5%88%AB%E5%86%8D%E6%B3%A1%E6%B0%B4%E5%8C%96%E5%86%BB%22%7D&rank=&style_id=40132&topic_id=7712928095406146074"
+        "url": "https://www.toutiao.com/trending/7713263419964526106/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713263419964526106%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E8%BF%94%E5%9B%9E%E5%90%8E%E4%BC%9A%E5%81%9A%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7713263419964526106"
       },
       {
-        "time": "05:36",
-        "title": "业主16个月不交物业费被起诉",
-        "summary": "热度 4,188,030 · 今日头条热榜第 9 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "男子失明36年种20亩地养21头猪",
+        "summary": "热度 4,738,607 · 今日头条热榜第 9 名 · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜"
         ],
-        "heat": 4188030,
+        "heat": 4738607,
         "rank": 9,
-        "url": "https://www.toutiao.com/trending/7712321209316196415/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712321209316196415%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%9A%E4%B8%BB16%E4%B8%AA%E6%9C%88%E4%B8%8D%E4%BA%A4%E7%89%A9%E4%B8%9A%E8%B4%B9%E8%A2%AB%E8%B5%B7%E8%AF%89%22%7D&rank=&style_id=40132&topic_id=7712321209316196415"
+        "url": "https://www.toutiao.com/trending/7712457523685441577/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712457523685441577%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E5%A4%B1%E6%98%8E36%E5%B9%B4%E7%A7%8D20%E4%BA%A9%E5%9C%B0%E5%85%BB21%E5%A4%B4%E7%8C%AA%22%7D&rank=&style_id=40132&topic_id=7712457523685441577"
       },
       {
-        "time": "05:36",
-        "title": "国乒职业生涯不再单行道",
-        "summary": "热度 3,789,486 · 今日头条热榜第 10 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "王楚钦：上场便全力以赴",
+        "summary": "热度 4,287,669 · 今日头条热榜第 10 名 · new · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜",
+          "new"
+        ],
+        "heat": 4287669,
+        "rank": 10,
+        "url": "https://www.toutiao.com/trending/7712852021916778515/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712852021916778515%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E6%A5%9A%E9%92%A6%EF%BC%9A%E4%B8%8A%E5%9C%BA%E4%BE%BF%E5%85%A8%E5%8A%9B%E4%BB%A5%E8%B5%B4%22%7D&rank=&style_id=40132&topic_id=7712852021916778515"
+      },
+      {
+        "time": "13:57",
+        "title": "《慌啥子嘛》歌红了争议也多了",
+        "summary": "热度 3,879,643 · 今日头条热榜第 11 名 · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜"
         ],
-        "heat": 3789486,
-        "rank": 10,
-        "url": "https://www.toutiao.com/trending/7712892725305065514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712892725305065514%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%B9%92%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E4%B8%8D%E5%86%8D%E5%8D%95%E8%A1%8C%E9%81%93%22%7D&rank=&style_id=40132&topic_id=7712892725305065514"
+        "heat": 3879643,
+        "rank": 11,
+        "url": "https://www.toutiao.com/trending/7712879119981232169/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712879119981232169%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E3%80%8A%E6%85%8C%E5%95%A5%E5%AD%90%E5%98%9B%E3%80%8B%E6%AD%8C%E7%BA%A2%E4%BA%86%E4%BA%89%E8%AE%AE%E4%B9%9F%E5%A4%9A%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7712879119981232169"
       },
       {
-        "time": "05:36",
-        "title": "新疆一高速公路发生泥石流？假的",
-        "summary": "热度 3,428,869 · 今日头条热榜第 11 名 · refuteRumors · 抓取于 05:36",
+        "time": "13:57",
+        "title": "新教材错字连篇？官方辟谣",
+        "summary": "热度 3,510,447 · 今日头条热榜第 12 名 · refuteRumors · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜",
           "refuteRumors"
         ],
-        "heat": 3428869,
-        "rank": 11,
-        "url": "https://www.toutiao.com/trending/7712803912226537481/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712803912226537481%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E7%96%86%E4%B8%80%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E5%8F%91%E7%94%9F%E6%B3%A5%E7%9F%B3%E6%B5%81%EF%BC%9F%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7712803912226537481"
-      },
-      {
-        "time": "05:36",
-        "title": "韩红在香港领取行政长官社区服务奖状",
-        "summary": "热度 3,102,569 · 今日头条热榜第 12 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 3102569,
+        "heat": 3510447,
         "rank": 12,
-        "url": "https://www.toutiao.com/trending/7713211940461511178/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713211940461511178%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9F%A9%E7%BA%A2%E5%9C%A8%E9%A6%99%E6%B8%AF%E9%A2%86%E5%8F%96%E8%A1%8C%E6%94%BF%E9%95%BF%E5%AE%98%E7%A4%BE%E5%8C%BA%E6%9C%8D%E5%8A%A1%E5%A5%96%E7%8A%B6%22%7D&rank=&style_id=40132&topic_id=7713211940461511178"
+        "url": "https://www.toutiao.com/trending/7712834885953568831/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712834885953568831%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E6%95%99%E6%9D%90%E9%94%99%E5%AD%97%E8%BF%9E%E7%AF%87%EF%BC%9F%E5%AE%98%E6%96%B9%E8%BE%9F%E8%B0%A3%22%7D&rank=&style_id=40132&topic_id=7712834885953568831"
       },
       {
-        "time": "05:36",
-        "title": "塞尔维亚反对派为何迅速清算武契奇",
-        "summary": "热度 2,807,321 · 今日头条热榜第 13 名 · interpretation · 抓取于 05:36",
+        "time": "13:57",
+        "title": "国台办回应台湾“九合一”选举结果",
+        "summary": "热度 3,176,383 · 今日头条热榜第 13 名 · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜",
-          "interpretation"
+          "热搜"
         ],
-        "heat": 2807321,
+        "heat": 3176383,
         "rank": 13,
-        "url": "https://www.toutiao.com/trending/7713184489710554678/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713184489710554678%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%8F%8D%E5%AF%B9%E6%B4%BE%E4%B8%BA%E4%BD%95%E8%BF%85%E9%80%9F%E6%B8%85%E7%AE%97%E6%AD%A6%E5%A5%91%E5%A5%87%22%7D&rank=&style_id=40132&topic_id=7713184489710554678"
+        "url": "https://www.toutiao.com/trending/7713383687383334963/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713383687383334963%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%8F%B0%E6%B9%BE%E2%80%9C%E4%B9%9D%E5%90%88%E4%B8%80%E2%80%9D%E9%80%89%E4%B8%BE%E7%BB%93%E6%9E%9C%22%7D&rank=&style_id=40132&topic_id=7713383687383334963"
       },
       {
-        "time": "05:36",
-        "title": "乌克兰男性为躲征召和岳母结婚",
-        "summary": "热度 2,540,169 · 今日头条热榜第 14 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 2540169,
-        "rank": 14,
-        "url": "https://www.toutiao.com/trending/7712698554423083547/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712698554423083547%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B9%8C%E5%85%8B%E5%85%B0%E7%94%B7%E6%80%A7%E4%B8%BA%E8%BA%B2%E5%BE%81%E5%8F%AC%E5%92%8C%E5%B2%B3%E6%AF%8D%E7%BB%93%E5%A9%9A%22%7D&rank=&style_id=40132&topic_id=7712698554423083547"
-      },
-      {
-        "time": "05:36",
-        "title": "专家：中国应打响对美金融科技反击战",
-        "summary": "热度 2,298,440 · 今日头条热榜第 15 名 · interpretation · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜",
-          "interpretation"
-        ],
-        "heat": 2298440,
-        "rank": 15,
-        "url": "https://www.toutiao.com/trending/7713167110930697769/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713167110930697769%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%BA%94%E6%89%93%E5%93%8D%E5%AF%B9%E7%BE%8E%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%8F%8D%E5%87%BB%E6%88%98%22%7D&rank=&style_id=40132&topic_id=7713167110930697769"
-      },
-      {
-        "time": "05:36",
-        "title": "司机捡手机要100元辛苦费 乘客报警",
-        "summary": "热度 2,079,714 · 今日头条热榜第 16 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 2079714,
-        "rank": 16,
-        "url": "https://www.toutiao.com/trending/7713077666341995034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713077666341995034%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%B8%E6%9C%BA%E6%8D%A1%E6%89%8B%E6%9C%BA%E8%A6%81100%E5%85%83%E8%BE%9B%E8%8B%A6%E8%B4%B9+%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%22%7D&rank=&style_id=40132&topic_id=7713077666341995034"
-      },
-      {
-        "time": "05:36",
-        "title": "巴航天员为何只在中国空间站待几天",
-        "summary": "热度 1,881,803 · 今日头条热榜第 17 名 · interpretation · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜",
-          "interpretation"
-        ],
-        "heat": 1881803,
-        "rank": 17,
-        "url": "https://www.toutiao.com/trending/7713169712586165810/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713169712586165810%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%BA%E4%BD%95%E5%8F%AA%E5%9C%A8%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E5%BE%85%E5%87%A0%E5%A4%A9%22%7D&rank=&style_id=40132&topic_id=7713169712586165810"
-      },
-      {
-        "time": "05:36",
-        "title": "女子身高153难买衣服怒而自己做",
-        "summary": "热度 1,702,726 · 今日头条热榜第 18 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 1702726,
-        "rank": 18,
-        "url": "https://www.toutiao.com/trending/7713056374273081865/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713056374273081865%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E5%AD%90%E8%BA%AB%E9%AB%98153%E9%9A%BE%E4%B9%B0%E8%A1%A3%E6%9C%8D%E6%80%92%E8%80%8C%E8%87%AA%E5%B7%B1%E5%81%9A%22%7D&rank=&style_id=40132&topic_id=7713056374273081865"
-      },
-      {
-        "time": "05:36",
-        "title": "燃油车未来将何去何从",
-        "summary": "热度 1,540,690 · 今日头条热榜第 19 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 1540690,
-        "rank": 19,
-        "url": "https://www.toutiao.com/trending/7712283541349875731/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712283541349875731%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%87%83%E6%B2%B9%E8%BD%A6%E6%9C%AA%E6%9D%A5%E5%B0%86%E4%BD%95%E5%8E%BB%E4%BD%95%E4%BB%8E%22%7D&rank=&style_id=40132&topic_id=7712283541349875731"
-      },
-      {
-        "time": "05:36",
-        "title": "岳云鹏在开演唱会的场地办相声专场",
-        "summary": "热度 1,394,074 · 今日头条热榜第 20 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 1394074,
-        "rank": 20,
-        "url": "https://www.toutiao.com/trending/7710448304689840667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227710448304689840667%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B2%B3%E4%BA%91%E9%B9%8F%E5%9C%A8%E5%BC%80%E6%BC%94%E5%94%B1%E4%BC%9A%E7%9A%84%E5%9C%BA%E5%9C%B0%E5%8A%9E%E7%9B%B8%E5%A3%B0%E4%B8%93%E5%9C%BA%22%7D&rank=&style_id=40132&topic_id=7710448304689840667"
-      },
-      {
-        "time": "05:36",
-        "title": "iPhone Duo开合超63万次无法闭合",
-        "summary": "热度 1,261,410 · 今日头条热榜第 21 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 1261410,
-        "rank": 21,
-        "url": "https://www.toutiao.com/trending/7712038485574713882/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712038485574713882%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22iPhone+Duo%E5%BC%80%E5%90%88%E8%B6%8563%E4%B8%87%E6%AC%A1%E6%97%A0%E6%B3%95%E9%97%AD%E5%90%88%22%7D&rank=&style_id=40132&topic_id=7712038485574713882"
-      },
-      {
-        "time": "05:36",
-        "title": "个人大额存单起点降至10万元",
-        "summary": "热度 1,141,371 · 今日头条热榜第 22 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 1141371,
-        "rank": 22,
-        "url": "https://www.toutiao.com/trending/7712505350003654692/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712505350003654692%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AA%E4%BA%BA%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E8%B5%B7%E7%82%B9%E9%99%8D%E8%87%B310%E4%B8%87%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7712505350003654692"
-      },
-      {
-        "time": "05:36",
-        "title": "10岁姐姐教育不想上学的弟弟气场拉满",
-        "summary": "热度 1,032,755 · 今日头条热榜第 23 名 · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜"
-        ],
-        "heat": 1032755,
-        "rank": 23,
-        "url": "https://www.toutiao.com/trending/7713152147642401290/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713152147642401290%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2210%E5%B2%81%E5%A7%90%E5%A7%90%E6%95%99%E8%82%B2%E4%B8%8D%E6%83%B3%E4%B8%8A%E5%AD%A6%E7%9A%84%E5%BC%9F%E5%BC%9F%E6%B0%94%E5%9C%BA%E6%8B%89%E6%BB%A1%22%7D&rank=&style_id=40132&topic_id=7713152147642401290"
-      },
-      {
-        "time": "05:36",
-        "title": "电视开机率下降的原因是什么",
-        "summary": "热度 934,475 · 今日头条热榜第 24 名 · interpretation · 抓取于 05:36",
-        "source": "今日头条热榜",
-        "tags": [
-          "热搜",
-          "interpretation"
-        ],
-        "heat": 934475,
-        "rank": 24,
-        "url": "https://www.toutiao.com/trending/7713231920292695561/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713231920292695561%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E7%8E%87%E4%B8%8B%E9%99%8D%E7%9A%84%E5%8E%9F%E5%9B%A0%E6%98%AF%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7713231920292695561"
-      },
-      {
-        "time": "05:36",
-        "title": "张凯丽否认92岁母亲二次换肾",
-        "summary": "热度 845,548 · 今日头条热榜第 25 名 · recentProgress · 抓取于 05:36",
+        "time": "13:57",
+        "title": "52人摘橘仅留10元警方提级办理",
+        "summary": "热度 2,874,110 · 今日头条热榜第 14 名 · recentProgress · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜",
           "recentProgress"
         ],
-        "heat": 845548,
+        "heat": 2874110,
+        "rank": 14,
+        "url": "https://www.toutiao.com/trending/7712644569263079478/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712644569263079478%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2252%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E8%AD%A6%E6%96%B9%E6%8F%90%E7%BA%A7%E5%8A%9E%E7%90%86%22%7D&rank=&style_id=40132&topic_id=7712644569263079478"
+      },
+      {
+        "time": "13:57",
+        "title": "霍启刚首次公开追求郭晶晶全过程",
+        "summary": "热度 2,600,603 · 今日头条热榜第 15 名 · new · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜",
+          "new"
+        ],
+        "heat": 2600603,
+        "rank": 15,
+        "url": "https://www.toutiao.com/trending/7711589709977731635/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227711589709977731635%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9C%8D%E5%90%AF%E5%88%9A%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80%E8%BF%BD%E6%B1%82%E9%83%AD%E6%99%B6%E6%99%B6%E5%85%A8%E8%BF%87%E7%A8%8B%22%7D&rank=&style_id=40132&topic_id=7711589709977731635"
+      },
+      {
+        "time": "13:57",
+        "title": "梅朗雄称没有人能在军事上击败中国",
+        "summary": "热度 2,353,123 · 今日头条热榜第 16 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 2353123,
+        "rank": 16,
+        "url": "https://www.toutiao.com/trending/7713187886937751571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713187886937751571%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%85%E6%9C%97%E9%9B%84%E7%A7%B0%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7713187886937751571"
+      },
+      {
+        "time": "13:57",
+        "title": "国际乒联主席：中国球迷是发展关键",
+        "summary": "热度 2,129,193 · 今日头条热榜第 17 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 2129193,
+        "rank": 17,
+        "url": "https://www.toutiao.com/trending/7713424744628044338/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713424744628044338%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E9%99%85%E4%B9%92%E8%81%94%E4%B8%BB%E5%B8%AD%EF%BC%9A%E4%B8%AD%E5%9B%BD%E7%90%83%E8%BF%B7%E6%98%AF%E5%8F%91%E5%B1%95%E5%85%B3%E9%94%AE%22%7D&rank=&style_id=40132&topic_id=7713424744628044338"
+      },
+      {
+        "time": "13:57",
+        "title": "林诗栋复盘混双：适应能力还需加强",
+        "summary": "热度 1,926,574 · 今日头条热榜第 18 名 · hot · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜",
+          "hot"
+        ],
+        "heat": 1926574,
+        "rank": 18,
+        "url": "https://www.toutiao.com/trending/7713435502217216538/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713435502217216538%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9E%97%E8%AF%97%E6%A0%8B%E5%A4%8D%E7%9B%98%E6%B7%B7%E5%8F%8C%EF%BC%9A%E9%80%82%E5%BA%94%E8%83%BD%E5%8A%9B%E8%BF%98%E9%9C%80%E5%8A%A0%E5%BC%BA%22%7D&rank=&style_id=40132&topic_id=7713435502217216538"
+      },
+      {
+        "time": "13:57",
+        "title": "国乒职业生涯不再单行道",
+        "summary": "热度 1,743,236 · 今日头条热榜第 19 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 1743236,
+        "rank": 19,
+        "url": "https://www.toutiao.com/trending/7712892725305065514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712892725305065514%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%B9%92%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E4%B8%8D%E5%86%8D%E5%8D%95%E8%A1%8C%E9%81%93%22%7D&rank=&style_id=40132&topic_id=7712892725305065514"
+      },
+      {
+        "time": "13:57",
+        "title": "白岩松呼吁各地算清行人过街时间",
+        "summary": "热度 1,577,345 · 今日头条热榜第 20 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 1577345,
+        "rank": 20,
+        "url": "https://www.toutiao.com/trending/7713252366962917939/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713252366962917939%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%99%BD%E5%B2%A9%E6%9D%BE%E5%91%BC%E5%90%81%E5%90%84%E5%9C%B0%E7%AE%97%E6%B8%85%E8%A1%8C%E4%BA%BA%E8%BF%87%E8%A1%97%E6%97%B6%E9%97%B4%22%7D&rank=&style_id=40132&topic_id=7713252366962917939"
+      },
+      {
+        "time": "13:57",
+        "title": "印小天方辟谣和柳岩结婚生子",
+        "summary": "热度 1,427,241 · 今日头条热榜第 21 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 1427241,
+        "rank": 21,
+        "url": "https://www.toutiao.com/trending/7713414029423084082/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713414029423084082%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%96%B9%E8%BE%9F%E8%B0%A3%E5%92%8C%E6%9F%B3%E5%B2%A9%E7%BB%93%E5%A9%9A%E7%94%9F%E5%AD%90%22%7D&rank=&style_id=40132&topic_id=7713414029423084082"
+      },
+      {
+        "time": "13:57",
+        "title": "郭富城：专业表演者自律是必修课",
+        "summary": "热度 1,291,421 · 今日头条热榜第 22 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 1291421,
+        "rank": 22,
+        "url": "https://www.toutiao.com/trending/7713432273491594802/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713432273491594802%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%83%AD%E5%AF%8C%E5%9F%8E%EF%BC%9A%E4%B8%93%E4%B8%9A%E8%A1%A8%E6%BC%94%E8%80%85%E8%87%AA%E5%BE%8B%E6%98%AF%E5%BF%85%E4%BF%AE%E8%AF%BE%22%7D&rank=&style_id=40132&topic_id=7713432273491594802"
+      },
+      {
+        "time": "13:57",
+        "title": "空警500A飞抵珠海将亮相中国航展",
+        "summary": "热度 1,168,526 · 今日头条热榜第 23 名 · new · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜",
+          "new"
+        ],
+        "heat": 1168526,
+        "rank": 23,
+        "url": "https://www.toutiao.com/trending/7713436636285043209/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713436636285043209%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%A9%BA%E8%AD%A6500A%E9%A3%9E%E6%8A%B5%E7%8F%A0%E6%B5%B7%E5%B0%86%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%22%7D&rank=&style_id=40132&topic_id=7713436636285043209"
+      },
+      {
+        "time": "13:57",
+        "title": "A股“924”行情会否重来",
+        "summary": "热度 1,057,326 · 今日头条热榜第 24 名 · interpretation · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜",
+          "interpretation"
+        ],
+        "heat": 1057326,
+        "rank": 24,
+        "url": "https://www.toutiao.com/trending/7713424541967453746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713424541967453746%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22A%E8%82%A1%E2%80%9C924%E2%80%9D%E8%A1%8C%E6%83%85%E4%BC%9A%E5%90%A6%E9%87%8D%E6%9D%A5%22%7D&rank=&style_id=40132&topic_id=7713424541967453746"
+      },
+      {
+        "time": "13:57",
+        "title": "超强厄尔尼诺影响正加强",
+        "summary": "热度 956,708 · 今日头条热榜第 25 名 · 抓取于 13:57",
+        "source": "今日头条热榜",
+        "tags": [
+          "热搜"
+        ],
+        "heat": 956708,
         "rank": 25,
-        "url": "https://www.toutiao.com/trending/7713189031060652595/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713189031060652595%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BC%A0%E5%87%AF%E4%B8%BD%E5%90%A6%E8%AE%A492%E5%B2%81%E6%AF%8D%E4%BA%B2%E4%BA%8C%E6%AC%A1%E6%8D%A2%E8%82%BE%22%7D&rank=&style_id=40132&topic_id=7713189031060652595"
+        "url": "https://www.toutiao.com/trending/7713433729263209993/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713433729263209993%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B6%85%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%BD%B1%E5%93%8D%E6%AD%A3%E5%8A%A0%E5%BC%BA%22%7D&rank=&style_id=40132&topic_id=7713433729263209993"
       },
       {
-        "time": "05:36",
-        "title": "男子遇诈骗从不配合到腿软差点栽倒",
-        "summary": "热度 765,084 · 今日头条热榜第 26 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "男子钓鱼偶遇小猫奋力从对岸游过来",
+        "summary": "热度 865,665 · 今日头条热榜第 26 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "new"
         ],
-        "heat": 765084,
+        "heat": 865665,
         "rank": 26,
-        "url": "https://www.toutiao.com/trending/7712869592536302130/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712869592536302130%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E9%81%87%E8%AF%88%E9%AA%97%E4%BB%8E%E4%B8%8D%E9%85%8D%E5%90%88%E5%88%B0%E8%85%BF%E8%BD%AF%E5%B7%AE%E7%82%B9%E6%A0%BD%E5%80%92%22%7D&rank=&style_id=40132&topic_id=7712869592536302130"
+        "url": "https://www.toutiao.com/trending/7713031172867375667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713031172867375667%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E9%92%93%E9%B1%BC%E5%81%B6%E9%81%87%E5%B0%8F%E7%8C%AB%E5%A5%8B%E5%8A%9B%E4%BB%8E%E5%AF%B9%E5%B2%B8%E6%B8%B8%E8%BF%87%E6%9D%A5%22%7D&rank=&style_id=40132&topic_id=7713031172867375667"
       },
       {
-        "time": "05:36",
-        "title": "李家超向霍启山颁授铜紫荆星章",
-        "summary": "热度 692,276 · 今日头条热榜第 27 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "揭露“水房”里的罪恶勾当",
+        "summary": "热度 783,286 · 今日头条热榜第 27 名 · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
           "热搜"
         ],
-        "heat": 692276,
+        "heat": 783286,
         "rank": 27,
-        "url": "https://www.toutiao.com/trending/7713149862016942619/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713149862016942619%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%8E%E5%AE%B6%E8%B6%85%E5%90%91%E9%9C%8D%E5%90%AF%E5%B1%B1%E9%A2%81%E6%8E%88%E9%93%9C%E7%B4%AB%E8%8D%86%E6%98%9F%E7%AB%A0%22%7D&rank=&style_id=40132&topic_id=7713149862016942619"
+        "url": "https://www.toutiao.com/trending/7713057027656106534/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713057027656106534%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%8F%AD%E9%9C%B2%E2%80%9C%E6%B0%B4%E6%88%BF%E2%80%9D%E9%87%8C%E7%9A%84%E7%BD%AA%E6%81%B6%E5%8B%BE%E5%BD%93%22%7D&rank=&style_id=40132&topic_id=7713057027656106534"
       },
       {
-        "time": "05:36",
-        "title": "航天员返航为何要等待返回窗口",
-        "summary": "热度 626,397 · 今日头条热榜第 28 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "Kimi唐飞虎发文宣布离职",
+        "summary": "热度 708,747 · 今日头条热榜第 28 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "new"
         ],
-        "heat": 626397,
+        "heat": 708747,
         "rank": 28,
-        "url": "https://www.toutiao.com/trending/7713204198707301898/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713204198707301898%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%88%AA%E5%A4%A9%E5%91%98%E8%BF%94%E8%88%AA%E4%B8%BA%E4%BD%95%E8%A6%81%E7%AD%89%E5%BE%85%E8%BF%94%E5%9B%9E%E7%AA%97%E5%8F%A3%22%7D&rank=&style_id=40132&topic_id=7713204198707301898"
+        "url": "https://www.toutiao.com/trending/7713397706261185075/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713397706261185075%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22Kimi%E5%94%90%E9%A3%9E%E8%99%8E%E5%8F%91%E6%96%87%E5%AE%A3%E5%B8%83%E7%A6%BB%E8%81%8C%22%7D&rank=&style_id=40132&topic_id=7713397706261185075"
       },
       {
-        "time": "05:36",
-        "title": "男子花42元买彩票中625万",
-        "summary": "热度 566,788 · 今日头条热榜第 29 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "A股跨年行情正在酝酿吗",
+        "summary": "热度 641,300 · 今日头条热榜第 29 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "new"
         ],
-        "heat": 566788,
+        "heat": 641300,
         "rank": 29,
-        "url": "https://www.toutiao.com/trending/7713145706282304009/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713145706282304009%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E8%8A%B142%E5%85%83%E4%B9%B0%E5%BD%A9%E7%A5%A8%E4%B8%AD625%E4%B8%87%22%7D&rank=&style_id=40132&topic_id=7713145706282304009"
+        "url": "https://www.toutiao.com/trending/7713451756784487986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713451756784487986%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22A%E8%82%A1%E8%B7%A8%E5%B9%B4%E8%A1%8C%E6%83%85%E6%AD%A3%E5%9C%A8%E9%85%9D%E9%85%BF%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7713451756784487986"
       },
       {
-        "time": "05:36",
-        "title": "冬天戴帽子或有助稳定血压",
-        "summary": "热度 512,851 · 今日头条热榜第 30 名 · 抓取于 05:36",
+        "time": "13:57",
+        "title": "马克沁机枪竟成拦截无人机防空利器",
+        "summary": "热度 580,272 · 今日头条热榜第 30 名 · new · 抓取于 13:57",
         "source": "今日头条热榜",
         "tags": [
-          "热搜"
+          "热搜",
+          "new"
         ],
-        "heat": 512851,
+        "heat": 580272,
         "rank": 30,
-        "url": "https://www.toutiao.com/trending/7712250058951114793/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712250058951114793%22%2C%22hot_board_impr_id%22%3A%2220261129053651310524BDFEF7F2E716F2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%AC%E5%A4%A9%E6%88%B4%E5%B8%BD%E5%AD%90%E6%88%96%E6%9C%89%E5%8A%A9%E7%A8%B3%E5%AE%9A%E8%A1%80%E5%8E%8B%22%7D&rank=&style_id=40132&topic_id=7712250058951114793"
+        "url": "https://www.toutiao.com/trending/7713408415569022483/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713408415569022483%22%2C%22hot_board_impr_id%22%3A%2220261129135743E5A57B605834F1461A8D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%85%8B%E6%B2%81%E6%9C%BA%E6%9E%AA%E7%AB%9F%E6%88%90%E6%8B%A6%E6%88%AA%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%98%B2%E7%A9%BA%E5%88%A9%E5%99%A8%22%7D&rank=&style_id=40132&topic_id=7713408415569022483"
       }
     ],
     "tech": [
       {
-        "time": "23:21",
-        "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
-        "summary": "首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“呵呵，不予置评。” 参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；",
+        "time": "13:43",
+        "title": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试",
+        "summary": "据B站 UP 主“Kingh-J”消息，《植物大战僵尸 2》制作组正测试鸿蒙版包体，现向官方群成员发起招募， 预计将在 12 月中下旬进行稳定性测试。 本次测试面向鸿蒙设备招募，iOS、安卓端无法参与； 名额有限，并非报名就有资格，将会选取合适样本发放，如果筛选通过，将会有制作组工作人员联系你填写的 QQ 号（通过官方群私聊）及邮箱，请保持通讯畅通； 由于是稳定性测试，希望多多观察不同机型的表现效果，鼓励各类鸿蒙机型报名，非常感谢大家的参与。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/026.htm"
+        "url": "https://www.ithome.com/1/034/091.htm"
       },
       {
-        "time": "22:55",
-        "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
-        "summary": "据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故， 其中一架客机的翼梢小翼撞断，所幸没有人员伤亡。 报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。 事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待线， 机翼与紧随其后的一架客机发生擦碰。",
+        "time": "13:29",
+        "title": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展",
+        "summary": "据央视军事报道，今天，空警-500A 飞抵珠海。 空警-500A 飞机是我国自主研制的中型预警机，主要担负空中巡逻警戒及指挥控制任务。 与空警-500 飞机相比，空警-500A 在预警指挥、远程远海作战等方面的效能有显著提升。 IT之家查询获悉， 空警-500A 是中国以运-9 飞机为平台研制的中型预警指挥机，采用背负圆盘式相控阵预警雷达布局，配备数字阵列雷达技术及国产化信息系统，具备全天候空中预警与指挥控制能力，被称作是空中“千里眼”。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/022.htm"
+        "url": "https://www.ithome.com/1/034/089.htm"
       },
       {
-        "time": "22:14",
-        "title": "雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布",
-        "summary": "小米创始人、董事长兼 CEO 雷军昨日发文，披露了其 11 月 26 日前往微博公司参观学习的行程。 据微博数码消息，雷军到访新浪微博总部时， 遇到了小米 1 老用户现场催更小米 18。 IT之家注意到，雷军今日发文，回应了此次“催更”事件： 前几天，我到微博公司参观，有位微博员工拿出他的小米手机 1，还带着蒙德里安艺术家后盖，请我签字。 那一瞬间，我真的非常感动，仿佛回到了 15 年前小米手机刚刚发布。",
+        "time": "12:34",
+        "title": "一箭四星：长征六号丙遥三运载火箭发射成功",
+        "summary": "据央视新闻报道，北京时间 2026 年 11 月 29 日 11 时 53 分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证 01 星、02 星，中科卫星 12 星、13 星共 4 颗卫星送入预定轨道，飞行试验任务取得圆满成功。此次任务是长征系列运载火箭的第 683 次飞行。软媒旗下网站： IT之家最会买 - 返利返现优惠券 iPhone之家 Win7之家 Win10之家 Win11之家软媒旗下软件： 软媒手机APP应用魔方最会买要知IT之家，软媒旗下科技门户网站 - 爱科技，爱这里。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/017.htm"
+        "url": "https://www.ithome.com/1/034/086.htm"
       },
       {
-        "time": "21:30",
-        "title": "实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告",
-        "summary": "昨日（11 月 27 日），国家广播电视总局第 17 号令与第 18 号令正式施行。两项规定均明确， 有线电视与 IPTV 运营服务提供者应坚持直播优先原则，不得播放开机广告。 图源：Pexels 据大风新闻今日报道，华商报大风新闻记者走访商场，实测 TCL、卡萨帝、创维、飞利浦、长虹、东芝、海信、华为、小米、三星等 10 个品牌的电视机，通过遥控器或电视机设置的开关按钮尝试， 仅小米电视仍存在开机广告。",
+        "time": "12:15",
+        "title": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入",
+        "summary": "微信输入法 iOS 版已在苹果 TestFlight 推送了 4.0.2 版本更新。 据用户反馈，该版本微信输入法采用 WKWebView 方案， 实现了完全的免跳转语音输入。用户可在输入法中设置语音免跳转。相关页面显示，该功能支持： 无需跳转，即用即说仅在语音输入时占用麦克风唤起稍慢，暂不支持离线语音 IT之家附微信输入法本次更新日志如下： 语音输入支持「指令修改」，说完内容直接说要求，可改文字、加表情、翻译新增「语音个人词典」，记住你的个性化用词，让语音识别更准 iPhone 15 Pro 及以上机型新增语音免跳转模式隔空传送支持 Live Photo 优化 iOS 27 键盘顶部间距不一致的问题延伸阅读 iOS 系统长期限制第三方键盘扩展调用麦克风。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/011.htm"
+        "url": "https://www.ithome.com/1/034/081.htm"
       },
       {
-        "time": "21:17",
-        "title": "浙江大学团队用脑机接口治疗难治性抑郁症，在重大精神疾病精准治疗赛道实现突破",
-        "summary": "浙江大学发文，11 月 24 日，浙江大学计算机学院与双脑中心脑机接口团队联合多家单位，发布了面向难治性抑郁症精准治疗的侵入式脑机接口系统 —— DeepAxtiv，为全国约 3000 万被难治性抑郁症折磨的患者点亮了希望的曙光。 已开展的临床试验表明， DeepAxtiv 的疗效大幅优于当前国际同行平均水平，标志着我国侵入式脑机接口在重大精神疾病精准治疗赛道实现关键性突破。 据介绍，研究团队自主攻克三大核心技术体系： 全球首创抑郁个性化靶点选择技术 iTarget，能够为每位患者匹配最优治疗靶点，实现刺激干预方案的个性化优化；",
+        "time": "12:07",
+        "title": "彭博社记者施赖尔：《GTA 6》故事或地图扩展包有望随在线模式一同发布",
+        "summary": "《GTA Online》推出续作似乎已是大势所趋。与此同时，彭博社记者杰森 · 施赖尔认为，《GTA 6》也有望获得剧情扩展和地图扩展内容。 施赖尔在 YouTube 播客《Pablo Torre Finds Out》中透露，R 星方面称，开发下一款《GTA》不必再耗费 8 年时间。由于大量技术可以沿用，《GTA 7》或许会比玩家预想的更早到来。与此同时，沿用现有技术也可能让《GTA 6》更快迎来新内容。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/010.htm"
+        "url": "https://www.ithome.com/1/034/080.htm"
       },
       {
-        "time": "21:15",
-        "title": "2990 → 749 元：添可芙万 Stretch Plus 无线洗地机再降价，躺平 0 缠毛 25000Pa",
-        "summary": "添可芙万 Stretch Plus 高能版支持 25000Pa 劲吸，平躺 0 缠毛。 上市定价 2980 元，今日仅需 749 元近期新低。 今日叠加 88VIP 消费券 + 淘金币后，国补 20% 实付 1239 元。 实付大于 1200 元返 490 元（详询客服），折合仅需 749 元： 点击下方卡片领券后 → 点击宝贝右上角“…” → 点击弹出页面右下角“淘金币” 点击宝贝。 选择以旧换新（旧物可选数据线）下单实付 1239 元： 天猫添可 Stretch Plus 高能版 0 缠毛躺平洗地机换新国补 1239 元直达链接如果价格不对，大概率是淘金币不够 / 没有叠加以旧换新，下附方法。",
+        "time": "11:51",
+        "title": "我国自主研制的新一代军用大型运输机运-20B 抵达珠海，将首次亮相中国航展",
+        "summary": "第十六届中国国际航空航天博览会将于 12 月 7 日至 13 日在珠海举办。 据央视军事报道， 今天，运-20B 抵达珠海，将首次亮相中国航展。运-20B 是我国自主研制的新一代军用大型运输机，在运-20A 基础上换装国产发动机，可执行各种物资和人员长距离空中战略投送任务。 空军采取“飞行展示 + 地面静态展示”相结合方式选派 33 型 60 余件装备参展。 飞行展示方面，中国空军八一飞行表演队将与俄罗斯联邦空天军“勇士”飞行表演队、阿联酋空军“骑士”飞行表演队同场炫舞蓝天；",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/009.htm"
+        "url": "https://www.ithome.com/1/034/077.htm"
       },
       {
-        "time": "21:01",
-        "title": "荣耀 X90 Pro Max 手机三证齐全，消息称下个月发布",
-        "summary": "据博主 @体验more 今日爆料，荣耀 X90 Pro Max 手机已经三证齐全，支持 90W 快充以及 13300mAh 额定电池容量、支持 N79 频段，下个月发布。 据IT之家 11 月 16 日报道，博主 @数码闲聊站透露， 荣耀正试产 13300mAh 新电池，典型值预计在 13500mAh±。他认为，这块电池有可能在接下来的 7 英寸大屏中端机采用。博主还透露，2027 年还有更大的电池方案。",
+        "time": "10:58",
+        "title": "南极海冰面积四周锐减 50 万平方英里，创历史新低",
+        "summary": "11 月 27 日周五发布的一份报告显示，2026 年 10 月，南极海冰面积减少约 50 万平方英里，创下历史新低。 澳大利亚南极司（AAD）的数据显示，南极海冰在 9 月 11 日达到本年度冬季峰值，面积为 684 万平方英里，这是自 1979 年卫星观测启动以来第三低的冬季峰值。 在之后的四周里，南极海冰面积在 10 月接连刷新单日最低值，低于 2023 年 10 月的极端低值。当年糟糕的海冰环境，曾造成数千只帝企鹅幼雏死亡。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/008.htm"
+        "url": "https://www.ithome.com/1/034/073.htm"
       },
       {
-        "time": "21:00",
-        "title": "富士 X-T6 相机与 XF 50-140mm F2.8 II 镜头谍照曝光，12 月 2 日发布",
-        "summary": "Fuji Rumors 发布了富士 X-T6 相机与 XF 50-140mm F2.8 II 镜头的谍照，两款新品将于 12 月 2 日举办的富士 X Summit 活动上发布。 IT之家汇总两款新品目前已经曝光的信息供参考： 富士 X-T6 相机欧洲建议零售价为 2,099 欧元 （现汇率约合 15,315 元人民币），比前代贵 100 欧元搭载富士 X-Processor 6 处理器 4000 万像素 X-Trans CMOS 6 HR 传感器，采用 RGBW 子像素技术 8 档机身防抖支持 8K/30p 4:2:2 10bit 拍摄 “Forte Chrome”全新胶片模拟全新 NP-W255 电池，容量提升最高可达 16% 富士 XF 50-140mm F2.8 R LM OIS WR II 镜头 72mm 滤镜重 615 克内变焦设。",
+        "time": "10:43",
+        "title": "科学家研发月壤气凝胶，有望用于月球基地保温隔热",
+        "summary": "在月球建造设施成本高昂，因此学界正在广泛研究如何利用月球储量最丰富的资源 —— 覆盖地表的月尘，也就是月壤。 目前，往月球运送物资的成本大约为每公斤 120 万美元 （IT之家注：现汇率约合 801 万元人民币），所以宇航员如果能就地取材制造物资，将大幅降低开销。 科学家此前已经提出设想，利用月壤 3D 打印砖块、制作太阳能板，甚至当作栽培土豆的基质。如今，印第安纳州普渡大学的一支研究团队，使用模拟月壤研制出气凝胶材料，用来给月球居住舱隔热。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/007.htm"
+        "url": "https://www.ithome.com/1/034/071.htm"
       },
       {
-        "time": "20:55",
-        "title": "自研发动机新突破，大航跃迁 150 吨重复使用火箭发动机燃气发生器试验成功",
-        "summary": "11 月 28 日，国内商业航天公司大航跃迁发布消息称，其自主研发的 150 吨级重复使用液氧甲烷火箭发动机 QY-11 完成燃气发生器挤压试车试验。 官方介绍称，本次试验全程采用自研“火石一号”控制系统完成发动机点火控制与试验流程管理， 完成多工况点火，试验过程稳定，发动机工作参数符合预期，各项试验目标全部达成， 为后续整机试车及重复使用飞行奠定基础。 官方称，燃气发生器率先点燃，驱动涡轮泵高速运转，为发动机建立推进剂输送能力，完成主燃烧室点火。",
+        "time": "10:32",
+        "title": "重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出",
+        "summary": "苹果 App Store 商店显示，游戏《愤怒的小鸟：经典归来》已上架， 预计 2026 年 12 月 30 日推出。 IT之家附游戏简介如下： 《愤怒的小鸟：经典归来》作为史上最大移动游戏《愤怒的小鸟 2》的重续新篇， 即将重回中国市场！ 游戏由 Rovio 官方原班团队打造， 中国大陆地区由金山世游代理发行，旨在将弹弓弹射玩法进化到 20 时代， 它继承了简单有趣的触屏操作方式，但通过 3D 引擎技术、动态随机关卡、新角色和新魔法道具，带来了更丰富的策略性和破坏乐趣。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/004.htm"
+        "url": "https://www.ithome.com/1/034/070.htm"
       },
       {
-        "time": "20:44",
-        "title": "优派“VG1457-CN”双屏便携显示器开售：双 14 英寸 1200P 60Hz，1999 元",
-        "summary": "优派“VG1457-CN”双屏便携显示器现已开售， 售价 1999 元。 这款新品搭载两块 14 英寸 IPS 显示屏，单屏分辨率为 1920×1200，刷新率 60Hz，亮度 250 尼特；采用折叠一体化机身设计，闭合形态与普通 14 英寸笔记本相当，整机净重约 1.2kg；机身铰链支持 340° 大角度开合，内置一体式支架支持俯仰角度调节；内置 2W×2 双扬声器。 这款新品支持扩展、镜像、共享、全屏、双源五种工作模式；",
+        "time": "10:03",
+        "title": "“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发",
+        "summary": "国漫《武动乾坤》官方微博今日宣布，“武祖”林动接棒“炎帝”萧炎， 新番今日开播，首播 3 集连发。 《武动乾坤》第七季终极 PV： IT之家注：动漫版《武动乾坤》改编自天蚕土豆同名小说，第一季已于 2019 年 1 月播出，今年已经是连载的第七个年头。原著小说讲述了落魄林氏子弟林动，在小貂帮助下踏上修行一途为父复仇，后闯荡天玄大陆，最终踏入祖境（武祖）护佑苍生迎战异魔皇的故事。 根据原作走向，动漫第七季将迎来一段高燃剧情。",
         "source": "IT之家",
         "tags": [
           "科技",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/003.htm"
+        "url": "https://www.ithome.com/1/034/065.htm"
       }
     ],
     "ai": [
       {
-        "time": "22:32",
-        "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
-        "summary": "据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘。 IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“三星是大家都想去的公司，请多招一些人”，还希望三星在实习等环节提供更多实际工作体验的机会。 对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；",
+        "time": "12:22",
+        "title": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的",
+        "summary": "在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入，我们看起来是有点后怕， 这个钱是烧不完的。” 另一方面，张朝阳依然看好 AI 技术本身的前景，认为其能够帮助人类解决诸多问题。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/020.htm"
+        "url": "https://www.ithome.com/1/034/083.htm"
       },
       {
-        "time": "21:49",
-        "title": "华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等",
-        "summary": "华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GIF 动图等方式设置，并预置了“融合开发引擎”应用等。 IT之家附华为 MateBook Fold S 此次更新内容如下： 【个性外显】 1. 支持使用 AI 创作、上传 GIF 动图等方式设置个性外显 (设置> 桌面和个性化 > 个性外显 > 点“+”号图标) 2. 支持小艺圈选快捷设置，使用小艺圈选截图喜欢的照片，选择“贴到外屏显示”，即兴创作个性外显 3. 外屏锁屏鸿蒙键新增个性外显入口，上滑鸿蒙键，选择第一个图标，更快捷地进入个性外显 【系统】 1. 新增滚动截屏功能，支持滚动屏幕截取长图 (状态栏> 滚动截屏) 2. 状态栏支持显示实时网速 (设置> 通知和状态栏 > 状态栏 > 实。",
+        "time": "11:11",
+        "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
+        "summary": "2026 开源鸿蒙技术大会昨日在南京举行。据爱玛电动车官方公众号消息，爱玛科技与全球智慧物联网联盟（GIIC）、华为终端，三方联合签署合作备忘录，正式加入“鸿图计划”，启动开源鸿蒙在爱玛科技产品端的规模化搭载计划。 ▲ 图源：爱玛电动车官方公众号据介绍， 双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本， 搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/014.htm"
+        "url": "https://www.ithome.com/1/034/076.htm"
       },
       {
-        "time": "19:32",
-        "title": "《黑神话：悟空》制作人冯骥：AI 正在改写一条数百年未变的硬边界，智力首次脱离肉身变资本要素",
-        "summary": "11 月 27 日，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。 冯骥表示，最让自己忧心忡忡的，是 AI 正在改写一条数百年未变的硬边界 —— 智力在历史上第一次脱离肉身，从劳动要素变成了资本要素。 他称，在此之前，无论多高深的学问、多老辣的判断与直觉，统统长在活生生的人脑里。",
+        "time": "10:27",
+        "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
+        "summary": "据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求暂停当地一座数据中心的建设工程。 谷歌发言人向法新社回应称：“我们按照地方政府的要求暂停施工，等待进一步指示。谷歌在比利时经营超过 15 年，始终致力于遵守当地法律。” 当地时间 26 日，比利时有关部门透露，谷歌的数据中心项目位于比利时南部沙勒罗瓦附近一处占地 50 公顷的原矿区。由于谷歌未取得规划许可，当局要求公司停工。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/986.htm"
+        "url": "https://www.ithome.com/1/034/069.htm"
       },
       {
-        "time": "19:15",
-        "title": "我国太空数据中心在轨技术试验平台上线",
-        "summary": "据北京发布今日消息，11 月 27 日，2026 太空数据中心建设工作推进大会举行，大会公布了北京太空算力工作进展， 并发布了太空数据中心在轨技术试验平台。 据介绍，太空数据中心在轨技术试验平台正式上线，平台依托超大功率太空数据中心首发技术试验星 —— 辰光一号 01 星构建，标志着辰光一号 01 星在圆满完成既定在轨测试任务后，转入在轨试验服务阶段。 今年 7 月 24 日发射入轨后，它已稳定运行超 4 个月，在轨提供 25000TOPS 算力，部署 4 个专业模型和 2 个通用大模型完成在轨推理。",
+        "time": "09:51",
+        "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
+        "summary": "微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/11/28-2026/12/28。 IT之家注意到，和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.24 版本的微信新增了如下特性： 1.设置＞朋友权限变更为通讯录权限；",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/983.htm"
+        "url": "https://www.ithome.com/1/034/063.htm"
       },
       {
-        "time": "18:46",
-        "title": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布",
-        "summary": "2026 开源鸿蒙技术大会在南京举行。大会期间， 开源鸿蒙具身智能操作系统 RoboOH 2.0 Release 版本正式发布。 该系统通过 RoboMaestro 系统级运行底座与 RoboFrame 本体抽象层两大核心组件，构建兼容多种技术路线、支持不同机器人本体的开放系统架构，为国产具身智能产业提供了一套自主可控、生态开放的系统级底座。 RoboOH 2.0 支持多模型推理、数据采集及机器人运动控制等能力， 覆盖双足、四足、轮式及旋翼等不同形态。",
+        "time": "09:37",
+        "title": "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
+        "summary": "11 月 28 日，2026 开源鸿蒙技术大会在南京扬子江国际会议中心落幕。本次大会由开源鸿蒙项目群技术指导委员会（TSC）主办，华为承办，通过 1 场主论坛、20 场分论坛及创新成果展区，展示了开源鸿蒙在 AI Agent、具身智能、跨平台框架等前沿方向的最新进展。 ▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会金山办公研发总监陈旺带来《以性能突破与 AI 创新，助力办公体验再升级》实践报告。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/980.htm"
+        "url": "https://www.ithome.com/1/034/059.htm"
       },
       {
-        "time": "18:35",
-        "title": "美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品",
-        "summary": "据美联社报道，美国多个学区正在采取措施屏蔽谷歌的人工智能功能，并且正在考虑彻底弃用谷歌产品，除非该公司为他们提供一个永久规避 AI 功能的变通方案。 作为一项重大举措，洛杉矶学校官员已经在学校配发的设备上静默禁用了谷歌搜索中被称为 AI 概览 (AI Overview) 的 AI 生成摘要。此前谷歌曾表示，不会将其搜索产品与教育版 AI 工具进行拆分。 除了使用最广泛的学生笔记本电脑 —— 低成本的 Chromebook 之外，Google Docs 和 Classroom 等谷歌教育应用套件也已成为师生日常课业、家庭作业以及沟通中不可或缺的一部分。",
+        "time": "09:23",
+        "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
+        "summary": "韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示自主研发的人形机器人，这也是今年 7 月成立的 CEO 直属机器人体验（RX）业务推进室交出的首份成果。 三星不打算以炫目的机器人动作作为卖点，而是希望凭借机器人在工厂执行实际作业的能力，迈出商业化的第一步。 26 日，三星电子董事会赴位于首尔牛眠洞的首尔研发园区，观看 RX 业务推进室的人形机器人演示，了解研发进展。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/977.htm"
+        "url": "https://www.ithome.com/1/034/056.htm"
       },
       {
-        "time": "17:58",
-        "title": "《黑神话：悟空》制作人冯骥：从四年前开始，AI 可能已经逐渐控制了世界",
-        "summary": "11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。 冯骥在展开推演之前，先分享了自己的“暴论”—— 与很多人想象的 AI 失控时间点不同， 从四年前开始，AI 可能已经逐渐控制了世界。 他说，这是在一次吃饭聊天中与同事偶然扯出来的假说，一度让自己很上头。",
+        "time": "08:38",
+        "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
+        "summary": "游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文。文章发出后，引发全网热议。 冯骥在文中提到，当资本可以直接拿电费去批发智力，它向普通人购买工时的必要性，便从根子上动摇了。 无论我们如何论证 AI 给普通人赋能，人类智力的总稀缺性，都大大下降了。 他认为，AI 会给文娱内容行业带来空前的撕裂与两极分化：一面是旧时代的超级 IP 将拥有更强的马太效应（赢家通吃），一面是腰部从业者的利润微薄化乃至消失。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/945.htm"
+        "url": "https://www.ithome.com/1/034/049.htm"
       },
       {
-        "time": "17:45",
-        "title": "世界最高输电铁塔在江苏首次开展检修，外骨骼机器人辅助极限作业",
-        "summary": "11 月 28 日，位于江苏的 500 千伏凤城至梅里长江大跨越工程开展首次人工走线检修，外骨骼机器人首次投入这项高空作业。 据央视新闻报道，该工程是国内规模最大的超高压跨江输变电工程，承担着江苏北部清洁能源送往苏南用电负荷中心的任务，这也是世界最高输电铁塔的首次人工走线检修。 据江苏省送变电有限公司检修作业负责人郑熠珉介绍，这座铁塔长期运行在跨江高湿、多阵风环境中，随着运行时间积累，设备腐蚀、松动等隐患会慢慢滋生；",
+        "time": "07:56",
+        "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
+        "summary": "据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务： AI 数据中心。 本月早些时候，美国陆军部宣布，公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组织及私营机构，通过竞争方式遴选项目方案。 可供长期租赁的土地分布在布拉格堡、拉克尔堡和蓝草陆军仓库等多处军事设施内。 美国陆军倾向于同步建设发电设施和商业数据中心，也接受单独建设发电设施的方案。陆军部明确指出，仅建设数据中心的方案将不予考虑。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/942.htm"
+        "url": "https://www.ithome.com/1/034/041.htm"
       },
       {
-        "time": "17:05",
-        "title": "将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台",
-        "summary": "2026 开源鸿蒙技术大会今日在南京举行。此次大会上，上海海思重点介绍了基于开源鸿蒙构建的统一 OS 平台 —— Hi-OHOS。 官方表示，重构百亿 IoT 终端，需要一套系统原生的能力： 有联接 —— 分布式软总线结合星闪硬总线，兑现设备跨品牌跨品类互联互通； 有计算 ——AI 能力内建于系统框架，轻量终端也具备完整 AI 能力； 有感知 —— 系统级框架统一适配视觉、声学、IMU 等传感器件，感知数据即插即用，无需逐设备重复开发；",
+        "time": "07:50",
+        "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
+        "summary": "据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。 据IT之家了解，这家非营利机构同时承办大学先修课程考试，运营一套应用广泛的大学助学金申请服务。其在当地时间周五晚间发布声明称，本次数据泄露事件导致部分用户的基础账号信息暴露，黑客还在部分情况下发起了密码重置操作。 这次攻击瞄准的是美国高等教育体系里一个关键入口。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/928.htm"
+        "url": "https://www.ithome.com/1/034/039.htm"
       },
       {
-        "time": "16:54",
-        "title": "《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？",
-        "summary": "11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文，全文约 8000 字。文章发出后，引发全网热议。 冯骥在文章开篇提出了一个问题：当人工智能（AI）在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？他认为， 这就是后 AI 时代最重要的问题，没有之一。 在他看来，这轮 AI 革命与历次工业革命有两点根本不同： 一是“迁徙的高地没了” 过去，机器替代的是肌肉与脚力，人从农田退进车间，从流水线退进写字楼，一路往更费脑子的高处搬家，新冒出来的行业往往有着更细的分工，更强的手脑并用。",
+        "time": "07:46",
+        "title": "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
+        "summary": "当地时间 28 日，据美国 CNBC 报道，为建设支撑 AI 产业快速发展的大型数据中心，美国各地的科技企业纷纷争抢数量有限的电工、管道工等熟练建筑工人。美国建筑商与承包商协会（ABC）估计，2026 年美国建筑行业仅为满足用工需求，就需要净增 34.9 万名工人。 得克萨斯州阿比林市便面临这样的困境。数千名建筑工人涌入当地，参与大型数据中心项目的建设，房车营地和临时住房也随之扩建。与此同时，当地住宅建筑商和承包商却发现，手下的熟练工人纷纷被薪酬高得多的数据中心建设项目挖走。",
         "source": "IT之家",
         "tags": [
           "人工智能",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/927.htm"
+        "url": "https://www.ithome.com/1/034/038.htm"
       }
     ],
     "finance": [
+      {
+        "time": "13:30",
+        "title": "大额存单新规来了！起存门槛降到10万",
+        "summary": "买大额存单的门槛调低了！11月27日，央行出台新版《大额存单管理办法》，改动都有哪些，对咱们存钱有啥影响？变化一：大额存单门槛降了多少？大额存单保本保息，受存款保险保护，利率一般会比普通存款有优势，所以很多人喜欢买大额存单。但是以前咱们去买，起步门槛是20万，有时候资金不够，就没法参与。新规调整之后，个人认购起点降到10万元，机构投资者从1000万降到500万。门槛降低了，可买的人就更多了。 -->变化二：大额存单如何解决“难变现”？",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739557.shtml"
+      },
+      {
+        "time": "12:16",
+        "title": "1100余个项目涉资产规模近7万亿央企专业化整合再提速",
+        "summary": "央广财评｜1100余个项目涉资产规模近7万亿央企专业化整合再提速11月27日，国务院国资委召开中央企业专业化整合推进会，亮出过去一年1100余个整合项目、涉资6.8万亿元的“成绩单”，并部署了下一阶段整合任务。在新一轮国资国企改革纵深推进的背景下，这场整合直指央企发展痛点，既是破解内部同质化内卷的良方，也是做强主业、提升资本效率、角逐全球市场的关键举措。专业化整合的核心意义，首先是向内部低水平内卷“开刀”。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739541.shtml"
+      },
+      {
+        "time": "11:20",
+        "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+        "summary": "中新网海口11月29日电 (记者王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用得上、用得好。“高标准建设海南自由贸易港”(西安市)专场新闻发布会28日举行。会上介绍，海南自贸港建设以来，以“零关税、低税率”和“贸易、投资、跨境资金流动、人员进出、运输来往自由便利及数据安全有序流动”为主要特征的自贸港政策制度体系初步建立。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml"
+      },
+      {
+        "time": "10:04",
+        "title": "金观平：稳资本市场就是稳发展大局",
+        "summary": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确：稳资本市场就是稳经济，就是稳发展，就是稳大局。 -->看定位，前所未有。会议将资本市场置于经济发展大局的高度考量，意味着资本市场的平稳健康运行，不只是金融一域之事，而是牵动投资、消费、创新的全局性变量，是稳增长、稳就业、防风险、促创新的关键性举措。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml"
+      },
+      {
+        "time": "09:52",
+        "title": "前十个月物流需求向新新动能支撑明显",
+        "summary": "央视新闻客户端消息(新闻联播)：中国物流与采购联合会今天(11月28日)发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。今年1—10月，全国社会物流总额312.4万亿元，同比增长4.8%。从结构看，工业品物流需求基本盘稳固，升级特征明显。10月，装备制造业、高技术制造业物流需求均保持两位数增长，尤其是高技术制造业物流需求同比增长17.6%，为近五年内最高增速。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml"
+      },
+      {
+        "time": "09:51",
+        "title": "“双子星”联盟AE18航线首航厦门港",
+        "summary": "中新网厦门11月29日电 (吴冠标胡嘉睿)丹麦籍“马士基埃迪尔内”轮28日靠泊厦门海沧嵩屿集装箱码头，标志着马士基航运与赫伯罗特航运合营的“双子星”联盟旗下AE18航线首航厦门港，厦门港远洋航线网络进一步完善。据介绍，AE18航线共部署9艘约14500标准箱(TEU)级别船舶，周班运行，挂靠港序为上海—厦门—丹戎帕拉帕斯—阿尔赫西拉斯—丹吉尔—阿尔赫西拉斯—厦门，往返均经苏伊士运河，主要承运轻工日用品、纺织品服装、食品、家具及机电设备等货物。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739498.shtml"
+      },
+      {
+        "time": "09:24",
+        "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+        "summary": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。 -->降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金近4000亿元。融资保证金比例调整属于监管层“逆周期调节”措施，近年来，融资保证金比例已形成动态调整轨迹。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml"
+      },
+      {
+        "time": "08:45",
+        "title": "海南自贸港封关近一年整体运行平稳有序",
+        "summary": "中新网海口11月29日电 (记者王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻发言人王斌说，自2025年12月18日海南自贸港封关以来，物畅其流、人享其行、流量集聚等成效初显，顺利实现整体运行平稳有序目标。海南全岛封关运作，是我国坚定不移扩大高水平对外开放、推动建设开放型世界经济的标志性举措。王斌在会上介绍，封关后海南工作重心从“建制度”到“优制度”“见实效”转段升级。",
+        "source": "中国新闻网",
+        "tags": [
+          "财经",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml"
+      },
       {
         "time": "22:17",
         "title": "福州海丝文旅合作再拓新圈",
@@ -618,107 +716,19 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml"
-      },
-      {
-        "time": "21:28",
-        "title": "高交会观察：AI技术成果迭代升级加速场景落地",
-        "summary": "中新网深圳11月28日电 (记者程景伟索有为)第二十八届中国国际高新技术成果交易会28日在深圳闭幕。记者从本届高交会采访发现，AI技术成果持续迭代升级，从概念演示走向工业制造、民生服务、低空出行等真实场景，也吸引海内外客商到场对接合作。智能制造是AI落地的核心赛道之一。在思谋科技展位，专为高速产线、动态分拣打造的视觉传感器FST100吸引中外客商驻足。“这款工业智能传感器可实现毫秒级速度、微米级精度的视觉质检任务，如快速发现电子元器件的划痕、灰尘以及焊错等问题，最快一秒完成50个电子元器件的检测。",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml"
-      },
-      {
-        "time": "21:07",
-        "title": "福建首条直飞非洲客运航线在厦门开通",
-        "summary": "中新社厦门11月28日电 (吴冠标)厦门航空MF807航班28日从厦门高崎国际机场起飞，搭载200余名旅客飞往埃塞俄比亚首都亚的斯亚贝巴。这标志着福建首条直飞非洲的定期客运航线正式开通。亚的斯亚贝巴坐落于埃塞俄比亚高原，是非洲重要航空中转枢纽。据介绍，该航线每周往返一班，去程周六17时45分(北京时间)从厦门起飞，返程周日15时15分(当地时间)自亚的斯亚贝巴起飞。旅客经亚的斯亚贝巴博莱国际机场可中转至非洲50余个城市。",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739416.shtml"
-      },
-      {
-        "time": "20:44",
-        "title": "第五届赣南脐橙国际博览会签订脐橙销售合同11.48万吨",
-        "summary": "中新网江西寻乌11月28日电 (记者刘力鑫)28日，第五届赣南脐橙国际博览会(以下简称“博览会”)在江西赣州寻乌县开幕，28家果品销售企业现场签订脐橙销售合同11.48万吨，其中国外销售合约3000吨。赣州素有“世界橙乡”美誉，历经多年发展，如今赣南脐橙种植面积达190万亩、产量210万吨，是全国最大的脐橙主产区，形成了集种植生产、智能分级、包装仓储、冷链物流、精深加工于一体的赣南脐橙产业集群。寻乌县委书记黄斌在博览会开幕式上致辞表示，寻乌地处北纬25度黄金产橙带，光照充足、昼夜温差大，土壤富含硒、锌等微量元素，得天独厚的自然条件，造就寻乌脐橙果大皮薄、无核多汁、香甜浓郁的优良品质。",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml"
-      },
-      {
-        "time": "20:34",
-        "title": "三个维度透视前10个月规上工业利润走势",
-        "summary": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1至9月份加快0.5个百分点，今年以来继续保持两位数增长。华中科技大学经济学院教授韩民春表示，工业经济呈现稳步回升、效益持续改善的特点。“规上工业企业利润增长主要得益于三个方面：设备更新与减税降费政策撬动制造业投资、降低单位成本；全球AI算力投资周期与资源品价格回升带来上游及电子行业超额利润；",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml"
-      },
-      {
-        "time": "20:33",
-        "title": "宁夏同心农特产品“走出去”系列活动收官累计意向签约2.7亿元",
-        "summary": "中新网银川11月28日电 (记者于晶)11月28日，记者从宁夏同心县获悉，以“丝路相通·同心同行”为主题的宁夏同心旱塬牛肉品牌推介暨农特产品展销会，已于11月24日至28日先后在云南昆明、四川成都举办。至此，同心县2026年农特产品“走出去”系列活动落下帷幕，同心县累计达成意向采购项目87个，意向签约金额2.7亿元。此次西南展销会上，同心旱塬牛肉、滩羊肉、有机枸杞、同心圆枣、生态杂粮及道地药材等百余款农特产品集中亮相。",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739384.shtml"
-      },
-      {
-        "time": "20:23",
-        "title": "从“包袱”到抢手资源退役风机“拆”出新生",
-        "summary": "11月，商务部、国家发展改革委等九部门联合印发意见，明确发展退役光伏、废旧风机设备回收拆解。几十米甚至上百米高的风机，仅叶片就用了大量玻纤复合材料，体量巨大、材质特殊。这些庞然大物怎么从高空拆下来？拆下来的部件又去了哪里？ -->山地风场现场拆解老旧风机“以大代小”在山东临朐的一处山地风电场，退役风机拆解作业正紧张有序推进。伴随着吊车的轰鸣与现场指挥员的指令，数十米长的整组风机叶片被专用吊索牢牢锁固，平稳脱离轮毂机位后缓缓下放，精准落放在地面预先布设的专用承托支架上，全程缓冲防护，避免叶片壳体磕碰损伤。",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739379.shtml"
-      },
-      {
-        "time": "20:11",
-        "title": "冰雪旅游全域升温燃动冬日文旅 “冷资源”释放“热活力”催生“热消费”",
-        "summary": "央视网消息：随着气温降低，吉林2026—2027新雪季已经全面启幕，各大滑雪场陆续开板。吉林：多项服务升级提升冰雪出游体验随着吉林多地滑雪场陆续开板，冰雪消费持续升温，以租代买、轻装滑雪成为冰雪出游新趋势。交通配套也同步优化，持续提升市民游客冰雪出游体验。冰雪装备租赁成雪季消费亮点 -->在长春市二道区，依托滑雪客流红利，区域内雪具租赁门店由去年10月的1家增至如今的8家。相较于雪场统一制式装备，线下租赁门店雪服款式新颖、品牌齐全、尺码完备，可满足不同人群的穿搭和使用需求。",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739376.shtml"
-      },
-      {
-        "time": "20:08",
-        "title": "企业利润“晴雨表”，一幅动能转换“透视图”（经济时评）",
-        "summary": "随着“个子”越长越高、“体格”越发健硕，高技术制造业必将为经济发展注入更多源源不断的新动能。1至10月份，全国规模以上工业企业利润同比增长16.0%，较1至9月份加快0.5个百分点；其中10月当月同比增长20.1%，较9月份加快5.7个百分点……27日国家统计局发布的数据显示，当前我国工业生产总体平稳，新动能正快速成长。细读利润“晴雨表”，能看到产业持续优化升级的强劲势头。商业航天新赛道“百舸争流”，为航天器及运载火箭制造带来“红利”；",
-        "source": "中国新闻网",
-        "tags": [
-          "财经",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739370.shtml"
       }
     ],
     "stocks": [
       {
         "time": "00:00",
-        "title": "资金借道ETF入市净流入超万亿",
-        "summary": "近日，A股市场持续震荡，大量资金“越跌越买”。11月25日，逾370亿元资金借道ETF入市。值得关注的是，7月以来的市场调整中，ETF成为资金进场的重要通道。Wind数据显示，7月1日至11月25日，全市场ETF累计净流入约1.4万亿元，沪深300等核心宽基指数成为“压舱石”，四只大型沪深300ETF合计净流入超3500亿元。此外， 半导体材料设备等细分主题ETF也获资金积极加仓。11月25日，市场大幅调整之际，尾盘多只沪深300ETF出现了大幅放量。",
+        "title": "近4000亿增量资金即将进场",
+        "summary": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金近4000亿元。融资保证金比例调整属于监管层“逆周期调节”措施，近年来，融资保证金比例已形成动态调整轨迹。",
         "source": "东方财富",
         "tags": [
           "全球股市",
           "东方财富"
         ],
-        "url": "https://finance.eastmoney.com/a/202611273941036849.html",
+        "url": "https://finance.eastmoney.com/a/202611293942426082.html",
         "table": {
           "caption": "2026-11-29 公开行情快照（来源：腾讯行情 / 东方财富）",
           "columns": [
@@ -776,6 +786,17 @@
       },
       {
         "time": "00:00",
+        "title": "资金借道ETF入市净流入超万亿",
+        "summary": "近日，A股市场持续震荡，大量资金“越跌越买”。11月25日，逾370亿元资金借道ETF入市。值得关注的是，7月以来的市场调整中，ETF成为资金进场的重要通道。Wind数据显示，7月1日至11月25日，全市场ETF累计净流入约1.4万亿元，沪深300等核心宽基指数成为“压舱石”，四只大型沪深300ETF合计净流入超3500亿元。此外， 半导体材料设备等细分主题ETF也获资金积极加仓。11月25日，市场大幅调整之际，尾盘多只沪深300ETF出现了大幅放量。",
+        "source": "东方财富",
+        "tags": [
+          "全球股市",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611273941036849.html"
+      },
+      {
+        "time": "00:00",
         "title": "看好A股市场中长期投资价值",
         "summary": "近期市场调整，震荡加剧。在此背景下，多家私募机构密集发声，认为A股核心资产已具备长期安全边际，集体看好A股市场中长期投资价值。多和美投资、久期投资、抱朴容易等多家私募机构表示，市场风险得到释放，对A股中长期前景与回报抱有坚定信心，当前正是A股掘金的黄金时期。久期投资认为，此轮调整触发因素是海外高利率、高油价、高赤字背景下的美元流动性持续收紧，以及市场对AI作为主导产业的资本开支叙事出现分歧。抱朴容易强调，判断中国资产的价值，不应局限于短期市场表现，更应关注科技创新、产业竞争力、企业盈利和股东回报正发生深层变化。",
         "source": "东方财富",
@@ -798,14 +819,47 @@
       },
       {
         "time": "00:00",
-        "title": "科技股再定价基金经理拆解反弹逻辑",
-        "summary": "11月27日，科技股带头“冲锋”，A股迎来了一波久违的反弹。午间国务院常务会议释放增量政策与稳市信号之后，市场风险偏好快速抬升。截至收盘，创业板指大涨11.61%，科创50指数上涨超15%， 半导体、 通信等板块多股涨停。但若拉长时间来看，三季度以来，科技股经历了一场持续的“压力测试”。 同花顺统计数据显示，截至11月27日收盘，创业板指数7月1日以来下跌43.72%，科创50指数下跌39.02%。",
+        "title": "万亿资金“越跌越买” 路径高度集中流向了哪里",
+        "summary": "11月27日举行的国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。",
         "source": "东方财富",
         "tags": [
           "全球股市",
           "东方财富"
         ],
-        "url": "https://finance.eastmoney.com/a/202611283942118490.html"
+        "url": "https://finance.eastmoney.com/a/202611283942402053.html"
+      },
+      {
+        "time": "00:00",
+        "title": "大涨特涨！A股大反攻如何在投资中“抢占先机”",
+        "summary": "本周，沪指一度失守3500点，但周五受利好消息带动，上证指数大涨，再度收上3600点，创业板指更是大涨超11%，科创50指数大涨超15%。投资其实是一个环环相扣的过程，上证指数在3500点意味着整体市盈率约15倍，股息率超过2.7%，它盘桓的时间越久意味着底部越扎实，投资者理应看到的是机会而不是恐惧。本周五监管的最新发声，就是对价值和方向的加倍确认。为何轰轰烈烈的上涨会戛然而止？为何人人争相逃离的股市会创造系统性机会？",
+        "source": "东方财富",
+        "tags": [
+          "全球股市",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942423014.html"
+      },
+      {
+        "time": "00:00",
+        "title": "美股强劲反弹后何去何从？华尔街多维度研判后市",
+        "summary": "在经历上周的剧烈抛售后，美股本周迎来强劲反弹。不过，对于这轮反弹能否持续、此前的回调是否会进一步演变为熊市，华尔街分析师看法不一。历史经验表明，快速回调后的市场反弹未必意味着下跌行情已经结束，但当前宏观经济和货币政策环境也与以往多数熊市存在明显差异。本周，标普500指数累计上涨5.6%，创下2025年4月以来最大单周涨幅，纳指和道指分别上涨6.68%和5.46%。截至周五收盘，标普500指数报7297.49点，较10月创下的历史收盘高位低约6.7%，已走出回调区间。",
+        "source": "东方财富",
+        "tags": [
+          "全球股市",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942414881.html"
+      },
+      {
+        "time": "00:00",
+        "title": "增量资金来了！A股市场重要调整明起实施",
+        "summary": "此次调整，理论上可带来增量资金近4000亿元。11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例由100%调低至80%，相关规则调整自2026年11月30日起施行。降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金近4000亿元。今年1月，沪深北交易所根据当时的市场形势，将融资保证金比例由80%调高至100%，对于缓解杠杆风险顺周期累积、促进投资者理性交易起到了积极作用。",
+        "source": "东方财富",
+        "tags": [
+          "全球股市",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942428740.html"
       },
       {
         "time": "00:00",
@@ -828,74 +882,30 @@
           "东方财富"
         ],
         "url": "https://finance.eastmoney.com/a/202611273941005481.html"
-      },
-      {
-        "time": "00:00",
-        "title": "财报连续虚假记载！000909，公司及相关责任人被罚",
-        "summary": "*ST数源 (000909)11月27日晚间披露，公司及相关当事人收到浙江证监局出具的 《行政处罚决定书》，公司及数位时任高管和相关人员遭到处罚。根据浙江证监局处罚通报，经查明， *ST数源通过虚假视音频业务，虚增2020年年报营业收入、营业成本和利润总额；通过虚假贸易业务、贸易业务错误使用总额法，虚增2020年年报、2021年年报、2022年半年报营业收入、营业成本和利润总额；通过虚假项目咨询服务业务，虚减2021年年报利润总额、虚增2022年半年报营业收入和利润总额。",
-        "source": "东方财富",
-        "tags": [
-          "全球股市",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942410319.html"
-      },
-      {
-        "time": "00:00",
-        "title": "超万亿资金流向了哪里？",
-        "summary": "11月27日举行的国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。",
-        "source": "东方财富",
-        "tags": [
-          "全球股市",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942402053.html"
-      },
-      {
-        "time": "00:00",
-        "title": "华源证券孙苏雨：A股市场或逐步由前期调整转向震荡修复",
-        "summary": "11月28日，华源证券研究所宏观首席分析师孙苏雨在接受中国证券报·中证金牛座记者采访时表示，国务院常务会议研究持续深化资本市场投融资综合改革工作，进一步释放了维护资本市场平稳健康发展的积极信号。此次会议将资本市场作为专题议题进行研究，并提出坚持逆周期调节和改革攻坚两手抓，体现出稳定市场预期与深化资本市场改革并重的政策思路，资本市场在宏观经济发展中的重要性进一步凸显。孙苏雨表示，与11月6日国常会在防范化解风险相关部署中提及完善资本市场稳市机制相比，此次会议专门研究持续深化资本市场投融资综合改革，并明确提出资本市场事关经济发展大局，反映出政策层面对资本市场功能发挥和稳定运行的重视程度进一步提升。",
-        "source": "东方财富",
-        "tags": [
-          "全球股市",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942393885.html"
-      },
-      {
-        "time": "00:00",
-        "title": "上涨股票数创纪录成交额重新站上2万亿 A股市场全线走强半导体和光模块领涨",
-        "summary": "11月27日，A股市场放量大涨，市场成交额超2万亿元，上证指数涨逾3%，深证成指涨逾7%，创业板指涨逾11%，科创综指涨逾14%。A股市场超5380只股票上涨，上涨股票数量创历史新高，逾420只股票涨停。本周，上证指数、深证成指、创业板指、科创综指分别累计上涨2.06%、5.44%、10.48%、10.42%， 通信、 电子、 机械设备行业领涨，光模块、光通信、人形机器人等板块表现抢眼。资金面上，Wind数据显示，本周沪深两市主力资金有4个交易日出现净流入，资金情绪回暖。",
-        "source": "东方财富",
-        "tags": [
-          "全球股市",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942148085.html"
       }
     ],
     "aistocks": [
       {
-        "time": "16:15",
-        "title": "南京发布鸿蒙智能体三年行动计划：2028 年营收破千亿，集聚企业超 100 家",
-        "summary": "《科创板日报》今日报道，南京市今日发布《开源鸿蒙智能体发展行动计划（2026—2028 年）》，部署九项重点任务，涵盖鸿蒙智能体产品发展、生态企业培育、公共服务体系完善、产业园区建设、特色 OPC 社区打造、安全可信技术支撑体系构建、标杆场景打造及人才体系培育等。 按照该行动计划，目标到 2028 年，打造标杆场景超 10 个，集聚生态企业超 100 家， 企业营收规模超 1000 亿元，建成全国领先的鸿蒙智能体创新高地。",
+        "time": "10:19",
+        "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
+        "summary": "这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。” IT之家注意到，相关投诉覆盖了多种使用场景。例如，创业公司创始人彼得罗 · 希拉诺（Pietro Schirano）的领英资料显示他同时承接 Anthropic 的外包项目，他提出：“如果你用 Claude 模型开展 AI 研究，它会在每一个环节想方设法干扰这项工作。",
         "source": "IT之家",
         "tags": [
           "AI 与股市",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/920.htm"
+        "url": "https://www.ithome.com/1/034/067.htm"
       },
       {
-        "time": "00:00",
-        "title": "AI芯片国产化率有望大比例提升",
-        "summary": "从中国证监会官网IPO辅导公示系统获悉，由中国工程院院士、“星光中国芯工程”总指挥邓中翰创立的中星微技术股份有限公司（下称“中星微技术”）的IPO辅导状态近日变更为“辅导验收”。中星微技术是在数字感知领域拥有国际领先的 AI芯片设计技术和新一代AI视觉技术的高科技企业，面向公共安全、智慧能源、智慧交通、智慧金融、智慧林草、工业物联网、 车联网及家庭等领域，提供数智化行业应用及解决方案。根据证监会官网公告，中星微技术本次拟申报科创板IPO。",
-        "source": "东方财富",
+        "time": "07:27",
+        "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+        "summary": "特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。 Emag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。 特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。",
+        "source": "IT之家",
         "tags": [
           "AI 与股市",
-          "东方财富"
+          "IT之家"
         ],
-        "url": "https://finance.eastmoney.com/a/202611283942322660.html"
+        "url": "https://www.ithome.com/1/034/034.htm"
       },
       {
         "time": "00:00",
@@ -910,17 +920,6 @@
       },
       {
         "time": "00:00",
-        "title": "下半年融资额逐月下降具身智能估值逻辑骤变",
-        "summary": "今年下半年，具身智能行业仍有融资不断披露。11月23日，傲意科技宣布完成D轮融资，投资方包括中兵顺景、长江资本等。此番融资是这家布局灵巧手及其他产品的具身智能企业年内完成的第二轮融资。在此之前， 机器人应用服务平台擎天租也宣布完成数亿元战略融资，并将业务重心从机器人租赁向机器人生产力服务延伸。不过，相较于上半年融资市场的火热，进入下半年以来，具身智能行业的融资规模整体呈现回落态势。“现在融资挺难的。",
-        "source": "东方财富",
-        "tags": [
-          "AI 与股市",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942128535.html"
-      },
-      {
-        "time": "00:00",
         "title": "AI算力建设催生需求多家公司扩产高端电子树脂",
         "summary": "AI算力建设对覆铜板材料需求的拉动，正在电子树脂环节催生一轮以高端品类为主线的扩产。11月23日晚间， 道生天合材料科技（上海）股份有限公司发布公告称，拟在浙江省衢州智造新城投资建设年产8000吨高性能电子树脂项目。11月17日， 同宇新材料（广东）股份有限公司（以下简称“同宇新材”）发布公告称，拟合计投资8.24亿元建设两个树脂项目。 同宇新材在公告中披露，两个树脂项目主要产品定位不同。其中，“高性能树脂材料项目”产品主要为碳氢树脂等更高阶的高性能电子树脂和高性能电力树脂，“年产20万吨电子树脂项目（二期）”产品主要为聚苯醚树脂、双酚A酚醛环氧树脂等中高阶电子树脂。",
         "source": "东方财富",
@@ -932,25 +931,47 @@
       },
       {
         "time": "00:00",
-        "title": "华为概念股集体涨停！AI芯片全线走强，天数智芯、壁仞科技涨超25%，国产替代迎窗口？",
-        "summary": "11月27日，华为算力产业链再度集体走强。截至收盘， 华胜天成 （600410.SH）、 拓维信息 （002261.SZ）、 润和软件 （300339.SZ）、 恒为科技 （603496.SH）、 云鼎科技 （000409.SZ）、 软通动力 （301236.SZ）、 科蓝软件 （300663.SZ）、 诚迈科技 （300598.SZ）等多股涨停。11月26日，广东省发布算力发展“十五五”规划，提出缩小国产算力芯片与国际领先水平的代际差距，推动多元算力芯片异构融合，并鼓励算力中心优先使用国产算力芯片。",
+        "title": "美股点金丨纳指两次试探熊市边缘，超跌反弹后AI交易怎么走",
+        "summary": "美股再次度过了动荡的一周，市场在消化黄仁勋戏剧般回归英伟达利好后再次下探，继上周后于25日再度逼近技术性熊市门槛，尾盘风险偏好回归，资金抄底科技股助力三大股指在美国假日周录得反弹。随着12月到来，有关美联储政策， 人工智能 （AI）交易背后的逻辑分歧博弈仍将继续，与此同时，地缘政治因素也是影响市场情绪的一大不确定因素。近一周公布的美国经济数据继续为美联储进一步加息提供了支持。根据美国经济分析局报告， 10月份总体个人消费支出价格指数（PCE）上升3.8%，创下自5月以来的最高水平，剔除食品和能源的核心个人消费支出价格指数同比上涨3.3%，为2023年11月以来的最高水平，这也是美联储看重的通胀指标。",
         "source": "东方财富",
         "tags": [
           "AI 与股市",
           "东方财富"
         ],
-        "url": "https://finance.eastmoney.com/a/202611273941878714.html"
+        "url": "https://finance.eastmoney.com/a/202611293942457596.html"
       },
       {
         "time": "00:00",
-        "title": "如何应对市场动荡？算力板块掀涨停潮 | 权益市场日报",
-        "summary": "国内首份汇集注册分析师观点的复盘日报。AI摘要： 市场波动加大，中金建议增配债券、高股息等防御资产分散风险；2027 年全球流动性先紧后松，A 股盈利分化。算力板块需换挡重构，国产算力配套环节值得关注；人形机器人迎政策与行业标准催化，竞争转向系统交付能力。A股三大指数今日大幅反攻，沪指涨3.73%，深证成指涨7.24%，创业板指涨11.61%，科创50指数涨15.07%。沪深京三市成交额达到2.02万亿，较昨日大幅放量近7000亿。",
+        "title": "摩根大通：AI周期未完超配中国科技、金融、医疗保健和公用事业",
+        "summary": "据每日经济新闻报道，近日， 摩根大通亚洲股票策略主管、全球新兴市场股票策略联席主管Rajiv Batra发布《2027年亚洲股票策略展望》，对2027年亚洲股市整体持积极看法，认为近期市场动能回吐、仓位重新调整，反而改善了短期风险收益比。Rajiv Batra预计，亚洲周期在2027年上半年有望像2025年下半年那样回暖，有望支持亚洲股市保持向上趋势。背后的支撑因素主要来自AI资本开支与普及、安全与韧性相关支出，以及增长仍有韧性、通胀趋于温和的全球宏观环境。",
         "source": "东方财富",
         "tags": [
           "AI 与股市",
           "东方财富"
         ],
-        "url": "https://finance.eastmoney.com/a/202611273942025427.html"
+        "url": "https://finance.eastmoney.com/a/202611293942442822.html"
+      },
+      {
+        "time": "00:00",
+        "title": "IC独角兽IPO新进展！AI芯片国产化率有望大比例提升（附股）",
+        "summary": "从中国证监会官网IPO辅导公示系统获悉，由中国工程院院士、“星光中国芯工程”总指挥邓中翰创立的中星微技术股份有限公司（下称“中星微技术”）的IPO辅导状态近日变更为“辅导验收”。中星微技术是在数字感知领域拥有国际领先的 AI芯片设计技术和新一代AI视觉技术的高科技企业，面向公共安全、智慧能源、智慧交通、智慧金融、智慧林草、工业物联网、 车联网及家庭等领域，提供数智化行业应用及解决方案。根据证监会官网公告，中星微技术本次拟申报科创板IPO。",
+        "source": "东方财富",
+        "tags": [
+          "AI 与股市",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611283942322660.html"
+      },
+      {
+        "time": "00:00",
+        "title": "算力芯片龙头，资金大手笔买入！",
+        "summary": "国产算力芯片公司壁仞科技获南向资金持股量大幅增加。本周（11月23日至27日），港股市场主要股指集体上涨，恒生指数累计涨1.27%，恒生科技指数涨3.61%， 恒生中国企业指数涨1.19%。据证券时报·数据宝统计，本周南向资金合计净卖出137.54亿港元。阿里巴巴 -W获净买入26.46亿港元从本周上榜成交活跃股名单来看，共有17只个股上榜， 中芯国际本周港股通合计买卖总额最高，达到232.92亿港元；",
+        "source": "东方财富",
+        "tags": [
+          "AI 与股市",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942444462.html"
       },
       {
         "time": "00:00",
@@ -973,17 +994,6 @@
           "东方财富"
         ],
         "url": "https://finance.eastmoney.com/a/202611283942343597.html"
-      },
-      {
-        "time": "00:00",
-        "title": "美团三季度扭亏为盈王兴：外卖行业迎来拐点明年AI相关资本支出将低于今年",
-        "summary": "11月27日，美团（03690.HK）发布了2026年第三季度业绩报告。三季度，美团实现收入1156亿元，同比增长21.6%。 净利润为20.7亿元，去年同期净亏损为186亿元，实现扭亏为盈。分业务看，核心本地商业分部三季度收入同比增长16.8%至783亿元。其中商家服务的收入增长8.2%，主要受交易金额增加及线上营销活跃商家数量增加所带动。与自营品类如药品和酒类相关的商品销售收入增加至43亿元，同比增长75.8%。",
-        "source": "东方财富",
-        "tags": [
-          "AI 与股市",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942355888.html"
       }
     ],
     "gold": [
@@ -1029,8 +1039,41 @@
       },
       {
         "time": "00:00",
+        "title": "大金镯子又涨起来，投资金条卖爆了！水贝商户：人多到挤不进来",
+        "summary": "自今年9月以来，国际黄金价格已经连续三个月震荡下行。11月25日，现货黄金价格一度跌破每盎司3500美元关口，创下自2025年9月以来新低。11月27日，现货黄金价格出现较大幅度的反弹，但跟年初的高点相比，下跌幅度仍然超过30%。11月28日，国内主要品牌金店的足金首饰挂牌价在 1088元至1093元/克之间，较前一交易日有所上涨。其中， 周大福、 周大生报价1093元/克， 周生生和老凤祥均为1092元/克， 周六福为1088元/克。",
+        "source": "东方财富",
+        "tags": [
+          "黄金行情",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942445250.html"
+      },
+      {
+        "time": "00:00",
+        "title": "金价大跌，金店卖爆了",
+        "summary": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。11月27日，现货黄金价格出现较大幅度的反弹，但跟年初每盎司5596.33美元的高点相比， 下跌幅度仍然超过30%。金价回调，消费者购金热情明显上涨。",
+        "source": "东方财富",
+        "tags": [
+          "黄金行情",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942439885.html"
+      },
+      {
+        "time": "00:00",
+        "title": "“抢金条像买白菜” 专家提示：黄金也能跌得像股票",
+        "summary": "11月，国际金价急跌。深圳水贝，一些从每克1200多元就开始看金饰的准新人，终于买下了婚礼上要用的首饰。北京菜百，一位顾客带着3万预算去买金条，轮到她时，想要的规格已经卖完。她换了一根更重的，花了近8万。金价的急跌，改变了许多人的买卖。 对等着办喜事的人，一只20克的金镯，仅金料就能比一周前少花1500。但低价买到金条的买家也还有一笔账要算：日后卖回柜台，能拿回多少钱？卖家有一笔更大的账，金价急跌过程中，几十斤的存货会把这个幅度再放大。",
+        "source": "东方财富",
+        "tags": [
+          "黄金行情",
+          "东方财富"
+        ],
+        "url": "https://finance.eastmoney.com/a/202611293942428380.html"
+      },
+      {
+        "time": "00:00",
         "title": "黄金销量暴增！水贝商户：人多到挤不进来",
-        "summary": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。 金价回调，消费者购金热情明显上涨。 记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。11月27日，现货黄金价格出现较大幅度的反弹，但跟年初每盎司5596.33美元的高点相比，下跌幅度仍然超过30%。金价回调，消费者购金热情明显上涨。",
+        "summary": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。11月27日，现货黄金价格出现较大幅度的反弹，但跟年初每盎司5596.33美元的高点相比，下跌幅度仍然超过30%。金价回调，消费者购金热情明显上涨。",
         "source": "东方财富",
         "tags": [
           "黄金行情",
@@ -1040,7 +1083,7 @@
       },
       {
         "time": "00:00",
-        "title": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
+        "title": "重回3600美元！国际金价三周来首次周线上涨多家华尔街投行看多2027年",
         "summary": "当地时间11月28日，国际贵金属价格大涨，现货黄金重新站上3650美元。截至当日收盘，现货黄金涨2.45%，报3653.50美元/盎司；现货白银涨5.24%，报43.717美元/盎司。COMEX黄金期货涨2.44%，报3681.1美元/盎司；COMEX 白银期货涨5.35%，报43.985美元/盎司。在经历周三跌破3500美元、创下逾一年新低的剧烈调整后，金价迎来强势反弹，三周以来首次实现周度上涨。",
         "source": "东方财富",
         "tags": [
@@ -1073,65 +1116,65 @@
       },
       {
         "time": "00:00",
-        "title": "世界黄金协会：配置黄金需从战略性配置和动态调仓等层面考虑",
-        "summary": "11月26日，世界黄金协会发布的《中国不同经济周期下的黄金配置比例》报告测算显示， 黄金配置比例提高至16%时，对组合整体表现的改善最为明显。该报告基于2004年第一季度至2026年第三季度的中国市场数据，以股票占35%、债券占55%、现金占10%的假设组合为基准，测算加入黄金后，组合的风险与回报如何变化。报告提出，一方面，投资者应当重视黄金的长期配置，着眼于黄金跨周期贡献回报和分散风险的作用。另一方面，也可以根据不同经济周期进行动态调仓。",
+        "title": "白银价格已暴跌近70%，2027年涨幅或超黄金",
+        "summary": "据央视财经报道，本周，国际贵金属价格经历大幅震荡， 黄金期货以及白银期货主力合约价格均从年内高点显著回调。瑞银在给客户的最新报告中指出， 白银价格已经出现过度下跌，2027年的反弹幅度可能将超过黄金。11月27日，部分投资者赶在贵金属价格震荡回调之际逢低买入，推动国际金价和银价上涨。截至当天收盘，纽商所明年2月交割的黄金期货价格报每盎司3668.50美元，涨幅为2.91%；明年3月交割的白银期价报每盎司43.702美元，涨幅为7.81%。",
         "source": "东方财富",
         "tags": [
           "黄金行情",
           "东方财富"
         ],
-        "url": "https://finance.eastmoney.com/a/202611283942330168.html"
+        "url": "https://finance.eastmoney.com/a/202611293942431240.html"
       },
       {
         "time": "00:00",
-        "title": "金价波动加剧黄金还能发挥避险作用吗？",
-        "summary": "中经记者郝亚娟杨井鑫上海、北京报道近期，全球多类资产价格震荡，传统避险资产黄金也未能独善其身，引发投资者对黄金避险属性的重新审视。截至2026年11月26日收盘，国际现货黄金价格报3566.20美元/盎司，较今年1月29日创下的历史最高点5594.82美元/盎司累计下跌2028.62美元/盎司， 跌幅约36.26%。黄金自身价格波动加剧，是否意味着其避险功能有所弱化？从多元资产配置的角度来看，黄金能够发挥哪些作用，配置比例又应如何确定？",
+        "title": "白银价格年内已跌近70%！瑞银：反弹幅度或超黄金",
+        "summary": "本周，国际贵金属价格经历大幅震荡， 黄金、 白银期货主力合约价格均从年内高点显著回调。瑞银在给客户的最新报告中指出， 白银价格已经出现过度下跌， 2027年的反弹幅度可能超过黄金的反弹幅度。当前的白银价格较今年高点已跌近70%，这是数十年来最剧烈的抛售行情之一。瑞银策略师多米尼克·施尼德认为，尽管白银供需基本面趋于宽松，但美联储加息周期预计将于2027年第一季度结束，随后通胀逐步回落， 贵金属有望重获投资者青睐。",
         "source": "东方财富",
         "tags": [
           "黄金行情",
           "东方财富"
         ],
-        "url": "https://finance.eastmoney.com/a/202611283942398938.html"
-      },
-      {
-        "time": "00:00",
-        "title": "瑞银：2027年白银反弹幅度或超黄金",
-        "summary": "27日，部分投资者赶在贵金属价格震荡回调之际逢低买入，推动国际金价和银价上涨。截至当天收盘，纽商所明年2月交割的黄金期货价格报每盎司3668.50美元，涨幅为2.91%；明年3月交割的白银期价报每盎司43.702美元， 涨幅为7.81%。瑞银的最新报告指出，当前的白银价格较今年高点已暴跌近70%，这是数十年来最剧烈的抛售行情之一。瑞银策略师认为， 白银经历大规模抛售后已处于超卖状态，当前价格具备较好的中期配置价值。",
-        "source": "东方财富",
-        "tags": [
-          "黄金行情",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942407392.html"
-      },
-      {
-        "time": "00:00",
-        "title": "金价大涨，原因找到了",
-        "summary": "受美元走软、 黄金实物需求回升以及全球股市情绪改善等因素影响，国际黄金和白银期价27日大幅上涨，延续近期反弹趋势。美国节日假期后交易活动减少，一定程度上缓解了近期股市抛售给贵金属带来的承压局面。当日纽约商品交易所12月黄金期价达每盎司3650美元， 涨幅一度超过3%。12月白银期价为每盎司43.5美元， 涨幅一度超过8%。有分析指出，受抛售疲劳和积极的季节性因素提振，国际金价已从15个月低点强劲反弹，但现在断言市场触底为时尚早。",
-        "source": "东方财富",
-        "tags": [
-          "黄金行情",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942406463.html"
-      },
-      {
-        "time": "00:00",
-        "title": "金价强劲反弹，原因找到了！最新预测→",
-        "summary": "受美元走软、 黄金实物需求回升以及全球股市情绪改善等因素影响， 国际黄金和白银期价27日大幅上涨，延续近期反弹趋势。美国节日假期后交易活动减少，一定程度上缓解了近期股市抛售给贵金属带来的承压局面。当日纽约商品交易所12月黄金期价达每盎司3650美元， 涨幅一度超过3%。12月白银期价为每盎司43.5美元， 涨幅一度超过8%。有分析指出，受抛售疲劳和积极的季节性因素提振，国际金价已从15个月低点强劲反弹，但现在断言市场触底为时尚早。",
-        "source": "东方财富",
-        "tags": [
-          "黄金行情",
-          "东方财富"
-        ],
-        "url": "https://finance.eastmoney.com/a/202611283942375028.html"
+        "url": "https://finance.eastmoney.com/a/202611293942430412.html"
       }
     ],
     "global": [
       {
+        "time": "12:10",
+        "title": "受厄尔尼诺与洪灾双重冲击南非水果出口承压",
+        "summary": "中新网约翰内斯堡11月29日电南非鲜食葡萄行业协会本周下调了截至2027年3月的出口季预测，目前预计葡萄产量将比上一季减少10%。协会表示，此次下调预期主要是因为天气条件导致葡萄提前采收，同时早熟葡萄品种的产量下降。 -->受冬季洪灾以及与厄尔尼诺天气现象等不利天气影响，南非高附加值水果出口面临压力。葡萄和核果类水果种植者纷纷下调收成预期。南非水果种植者行业组织Hortgro近日也下调了2026—2027产季核果类水果的出口预期，预计出口量将较上一产季减少12%。",
+        "source": "中国新闻网",
+        "tags": [
+          "国际",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml"
+      },
+      {
+        "time": "12:10",
+        "title": "巴西帕尔梅拉斯队第四次夺得南美解放者杯冠军",
+        "summary": "中新社圣保罗11月28日电当地时间11月28日晚，2026年南美解放者杯决赛在乌拉圭首都蒙得维的亚举行。巴西帕尔梅拉斯队以1比0击败阿根廷拉普拉塔大学生队夺冠。这也是帕尔梅拉斯队继1999年、2020年和2021年后第四次捧起该项赛事冠军奖杯，追平巴西弗拉门戈队，并列成为夺冠次数最多的巴西俱乐部。当日比赛上半场，帕尔梅拉斯队占据控球优势，但未能突破对手防线。上半场尾声，卢卡斯·埃万热利斯塔(Lucas Evangelista)发动进攻，皮球经对方后卫折射后击中门柱。",
+        "source": "中国新闻网",
+        "tags": [
+          "国际",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739530.shtml"
+      },
+      {
+        "time": "08:16",
+        "title": "大熊猫“冉冉”抵达比利时开启旅外新生活",
+        "summary": "中新社比利时布吕热莱特11月28日电 (记者德永健)来自中国四川的成年雌性大熊猫“冉冉”28日抵达比利时，正式开启旅外新生活。当地时间28日中午，“冉冉”搭乘的飞机抵达比利时布鲁塞尔国家机场，中国驻比利时使馆临时代办李艳、比利时天堂动物园创始人兼董事长董博(Eric Domb)等嘉宾到场迎接，其后在警车的护卫下，“冉冉”换乘一辆卡车前往位于比利时埃诺省布吕热莱特市的天堂动物园落户。28日比利时气温骤降，天气寒冷，但众多“熊猫迷”在天堂动物园翘首以待，手持比利时和中国国旗欢迎“冉冉”。",
+        "source": "中国新闻网",
+        "tags": [
+          "国际",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739472.shtml"
+      },
+      {
         "time": "23:58",
         "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
-        "summary": "当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。此前，英国海上贸易行动办公室发布通报称，一艘货船在也门巴尔哈夫西南约64海里处的亚丁湾海域遭武装人员劫持。2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？英国试图打开“脱欧”后的贸易枷锁中新网评：三只松鼠不应拿“临时”当挡箭牌中新网评：直播间摆茅台卖杂牌，谁在装睡？",
+        "summary": "当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。此前，英国海上贸易行动办公室发布通报称，一艘货船在也门巴尔哈夫西南约64海里处的亚丁湾海域遭武装人员劫持。“考生雇人假报名挤走对手”，“公考围岗”如何治？2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？英国试图打开“脱欧”后的贸易枷锁中新网评：三只松鼠不应拿“临时”当挡箭牌中新网评：直播间摆茅台卖杂牌，谁在装睡？",
         "source": "中国新闻网",
         "tags": [
           "国际",
@@ -1175,7 +1218,7 @@
       {
         "time": "19:57",
         "title": "阿富汗一中学附近爆炸致10死110伤疑涉及人为疏忽",
-        "summary": "中新网 11月28日电据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。据法新社报道，阿内政部表示，初步调查显示，爆炸发生在库纳尔省首府阿萨达巴德市，该中学附近一处房屋内堆放着用于采矿和爆破作业的炸药。BBC报道援引阿内政部发言人的话称，爆炸由附近矿业公司的炸药储存库引起，疑涉及人为疏忽。地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
+        "summary": "中新网 11月28日电据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。据法新社报道，阿内政部表示，初步调查显示，爆炸发生在库纳尔省首府阿萨达巴德市，该中学附近一处房屋内堆放着用于采矿和爆破作业的炸药。BBC报道援引阿内政部发言人的话称，爆炸由附近矿业公司的炸药储存库引起，疑涉及人为疏忽。2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
         "source": "中国新闻网",
         "tags": [
           "国际",
@@ -1204,42 +1247,64 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739304.shtml"
-      },
-      {
-        "time": "16:57",
-        "title": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
-        "summary": "据日本方面27日消息，日本长崎市当天召开长崎核爆资料馆运营审议会会议，公布更新版展陈资料，将有关南京大屠杀的展陈解说文案改为“南京事件”。长崎市方面在审议会宣称，这一改动参考了日本主流历史教科书和外务省官方表述。多名审议会委员在会上表示，修改相关表述将招致国际批评，对此表达担忧。目前，该资料馆部分展陈更新工作已经启动，预计将于2027年3月中旬全部完成。相关文案此前披露时已引发多方反对。日本“继承和发展村山谈话会”理事长藤田高景指出，长崎核爆资料馆运营审议会受到右翼势力渗透。",
-        "source": "中国新闻网",
-        "tags": [
-          "国际",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739301.shtml"
-      },
-      {
-        "time": "14:06",
-        "title": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话",
-        "summary": "中新网北京11月28日电 (记者马帅莎)据中国载人航天工程办公室消息，11月28日，巴基斯坦总理穆罕默德·夏巴兹·谢里夫和巴基斯坦国防军司令兼陆军参谋长赛义德·阿西姆·穆尼尔元帅，在巴基斯坦太空与高层大气研究委员会总部，与在中国空间站执行神舟二十四号载人飞行任务的巴基斯坦航天员穆罕默德·齐尚·阿里进行了天地通话。(完)2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
-        "source": "中国新闻网",
-        "tags": [
-          "国际",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739211.shtml"
-      },
-      {
-        "time": "11:04",
-        "title": "菲律宾气象局：超强厄尔尼诺影响滞后 2027年初或达高峰",
-        "summary": "中新网马尼拉11月28日电菲律宾大气地球物理天文局27日表示，超强厄尔尼诺现象的影响可能存在滞后，预计2027年2月至3月菲律宾大部分地区降雨量远低于正常水平，干旱及水资源短缺风险或进一步加剧。据菲律宾媒体报道，菲律宾气象局气象服务助理主管帕古拉扬当天表示，厄尔尼诺的实际影响并非仅在其达到峰值时才会显现，影响可能在一段滞后期后进一步加剧。帕古拉扬说，受厄尔尼诺引发的持续干旱影响，菲律宾水库水位可能在2026年12月至2027年5月期间持续下降。",
-        "source": "中国新闻网",
-        "tags": [
-          "国际",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739149.shtml"
       }
     ],
     "geopolitics": [
+      {
+        "time": "12:26",
+        "title": "八国外长发联合声明呼吁巴勒斯坦于2027年第一季度举行选举",
+        "summary": "中新网 11月29日电综合外媒报道，法国、澳大利亚、加拿大、比利时、卢森堡、挪威、波兰和英国八国外交部长28日发表联合声明，呼吁巴勒斯坦民族权力机构在2027年第一季度举行立法委员会选举和总统选举。此前，阿巴斯10月10日发布总统令，宣布将两场选举推迟至2027年9月11日同时举行。 -->在声明中，八国外长对巴勒斯坦总统阿巴斯决定推迟原定11月28日举行的立法委员会选举，以及原定2027年初举行的总统选举深表遗憾。",
+        "source": "中国新闻网",
+        "tags": [
+          "全球局势",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml"
+      },
+      {
+        "time": "12:07",
+        "title": "美国加州突发5级地震",
+        "summary": "中新网 11月29日电据法新社报道，美国加利福尼亚州当地时间28日发生5.0级地震，洛杉矶地区窗户震动。美国地质调查局报告称，震中位于加利福尼亚州洛杉矶附近的曼哈顿比奇近海。地震发生后，接连出现多次余震。据报道，目前尚无人员受伤或重大财产损失的报告。加利福尼亚州州长紧急事务办公室表示，正在积极与地方官员合作，评估地震造成的影响。该办公室补充说：“地震具有不可预测性，请做好应对余震的准备。” -->2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
+        "source": "中国新闻网",
+        "tags": [
+          "全球局势",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml"
+      },
+      {
+        "time": "09:06",
+        "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
+        "summary": "中新网 11月29日电综合俄罗斯媒体报道，俄罗斯科学院“统一地球物理局”堪察加分部表示，俄远东堪察加半岛发生6.2级地震。据报道，地震发生于北京时间28日21时15分，震中位于北纬53.64度、东经158.09度，震源深度189公里。报道还提到，震中距堪察加边疆区首府堪察加彼得罗巴甫洛夫斯克市78公里。“考生雇人假报名挤走对手”，“公考围岗”如何治？2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
+        "source": "中国新闻网",
+        "tags": [
+          "全球局势",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml"
+      },
+      {
+        "time": "06:38",
+        "title": "埃森科特回应“轮值总理”提议邀内塔尼亚胡面谈",
+        "summary": "当地时间11月28日晚，获以色列总统授权组阁的正直党领导人埃森科特回应看守政府总理内塔尼亚胡的轮值提议，邀请内塔尼亚胡及其团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。埃森科特表示，近三周来利库德集团多次拒绝和回避谈判，如果其真愿意团结，他将在接下来的24小时内评估其诚意。据以色列方面消息，利库德集团称，内塔尼亚胡和埃森科特将于29日上午会面，就组建联合政府进行直接谈判。内塔尼亚胡当晚稍早时发表声明称，愿与埃森科特在拟议的联合政府中轮流担任总理，且由埃森科特先出任。",
+        "source": "中国新闻网",
+        "tags": [
+          "全球局势",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739470.shtml"
+      },
+      {
+        "time": "06:38",
+        "title": "纽约举行感恩节大游行 100个大型充气装置创纪录",
+        "summary": "中新社纽约11月28日电 (记者王帆)因恶劣天气延期的第100届梅西百货感恩节大游行28日在美国纽约曼哈顿举行。今年的游行规模创下历史纪录，涉及100个大型充气装置、28辆花车、31组小丑队伍以及多支行进乐队和表演团体。在创纪录的100个大型充气装置中，巨型卡通气球依然最引人注目。除了深受观众喜爱的经典形象外，本届感恩节大游行还推出多个新造型，包括魔法师学徒“米奇”、头戴圣诞皇冠的“布鲁伊”、怀抱苹果的“凯蒂猫”、专捡蓝色灯泡的“松鼠厄尔”等。",
+        "source": "中国新闻网",
+        "tags": [
+          "全球局势",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739469.shtml"
+      },
       {
         "time": "00:28",
         "title": "美方被曝正施压以色列落实加沙停火协议",
@@ -1254,7 +1319,7 @@
       {
         "time": "21:46",
         "title": "俄罗斯堪察加半岛发生6.8级地震震源深度200公里",
-        "summary": "中国地震台网正式测定：11月28日21时15分，在俄罗斯堪察加半岛(北纬53.75度，东经158.20度)发生6.8级地震，震源深度200公里。2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？英国试图打开“脱欧”后的贸易枷锁中新网评：三只松鼠不应拿“临时”当挡箭牌中新网评：直播间摆茅台卖杂牌，谁在装睡？国产大邮轮落子广州大船经济何以成势为何要打穿天山建隧道？",
+        "summary": "中国地震台网正式测定：11月28日21时15分，在俄罗斯堪察加半岛(北纬53.75度，东经158.20度)发生6.8级地震，震源深度200公里。“考生雇人假报名挤走对手”，“公考围岗”如何治？2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？英国试图打开“脱欧”后的贸易枷锁中新网评：三只松鼠不应拿“临时”当挡箭牌中新网评：直播间摆茅台卖杂牌，谁在装睡？",
         "source": "中国新闻网",
         "tags": [
           "全球局势",
@@ -1294,176 +1359,143 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739105.shtml"
-      },
-      {
-        "time": "06:46",
-        "title": "科威特召见伊朗大使抗议伊“持续袭击”",
-        "summary": "科威特外交部27日召见伊朗驻科大使，就前一天导致两名意大利公民死亡的无人机袭击事件提出抗议。科威特外交部当日在社交媒体平台发表声明称，伊朗26日使用无人机袭击科威特一处重要设施，造成两名意大利公民死亡、一名科威特公民和一名巴基斯坦公民受伤，并造成严重财产损失。声明说，已向伊朗大使递交正式照会，抗议伊朗针对科威特的“持续袭击”。科外交部副大臣哈马德·马沙安在当日召见伊朗大使时表示，这些袭击公然侵犯科威特主权和领土完整，严重违反国际法和《联合国宪章》。",
-        "source": "中国新闻网",
-        "tags": [
-          "全球局势",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739097.shtml"
-      },
-      {
-        "time": "06:44",
-        "title": "美官员称美国空军云计算平台遭黑客入侵",
-        "summary": "当地时间11月27日，央视记者获悉，一名美国官员证实，美国空军的云计算平台遭黑客入侵，此次网络安全事件可能导致敏感军事信息泄露。目前，官方尚未透露入侵发生的具体时间及其造成的实际影响。美国空军发言人表示，国防部不会就特定网络和系统的安全状况、漏洞或运行状态发表评论。发言人同时称，空军正持续采取措施保护部门信息、系统和任务能力，确保关键作战资产的安全、韧性和可用性仍是首要任务。近期，美国联邦机构接连发生网络安全事件。",
-        "source": "中国新闻网",
-        "tags": [
-          "全球局势",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739096.shtml"
-      },
-      {
-        "time": "06:40",
-        "title": "普京出席“彼尔姆”号核潜艇升旗仪式",
-        "summary": "中新社莫斯科11月27日电俄罗斯总统普京27日在阿尔汉格尔斯克州北德文斯克出席“彼尔姆”号多用途导弹核潜艇海军军旗升旗仪式，标志着这艘新型攻击核潜艇正式加入俄海军战斗序列。据俄总统网站消息，“彼尔姆”号是首艘搭载“锆石”高超音速巡航导弹的核潜艇。普京在升旗仪式上说，“彼尔姆”号是过去6年间交付给俄海军舰队的第5艘“亚森-M”级核潜艇。俄罗斯是世界上极少数能够建造此类强大核潜艇的国家之一。“亚森-M”级多用途核潜艇既能满足当前的作战需求，也能适应未来的任务要求，是俄海军的重要组成部分。",
-        "source": "中国新闻网",
-        "tags": [
-          "全球局势",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739094.shtml"
-      },
-      {
-        "time": "20:24",
-        "title": "加拿大近30万民众联名请愿要求驱逐美国大使",
-        "summary": "中新社北京11月27日电渥太华消息：当地时间26日，呼吁加拿大政府驱逐美国驻加大使皮特·胡克斯特拉的请愿书被提交至加拿大国会众议院。该请愿书由近30万加拿大民众实名联署。加拿大众议院网站显示，这份编号为e-7531的请愿书由加拿大西部城市卡尔加里居民莉安·沃克(Leanne Walker)发起，于7月21日开放签名，11月18日截止，共获得285993个实名签名。加拿大绿党领袖伊丽莎白·梅26日将请愿书提交至众议院。",
-        "source": "中国新闻网",
-        "tags": [
-          "全球局势",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-27/10738967.shtml"
-      },
-      {
-        "time": "19:18",
-        "title": "伊朗海军司令称夺回两艘被美军劫持的油轮",
-        "summary": "据伊朗方面27日消息，伊朗海军司令沙赫拉姆·伊拉尼当天说，伊朗海军突击队夺回两艘此前被美军劫持的油轮。伊拉尼还表示，霍尔木兹海峡将继续保持关闭。伊朗海军不断升级各类装备系统，并与伊朗伊斯兰革命卫队海军密切合作，监视敌方一切动向，将在“适当时机应对任何带有特定目的的行动”。伊朗伊斯兰共和国军队总司令哈塔米24日时曾表示，在伊朗提出的七项条件得到落实之前，伊方不仅不会开放霍尔木兹海峡，还将进一步收紧对海峡的封锁。",
-        "source": "中国新闻网",
-        "tags": [
-          "全球局势",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/gj/2026/11-27/10738962.shtml"
       }
     ],
     "society": [
       {
-        "time": "21:25",
-        "title": "黑龙江齐齐哈尔：老工业基地转型 “数字鹤城”启新程",
-        "summary": "中新网齐齐哈尔11月28日电 (记者田德雨)11月27日，由黑龙江省委宣传部、省数据局组织的“给力！新引擎”数字经济篇主题采访活动走进齐齐哈尔市。作为老工业基地和绿色食品基地，齐齐哈尔锚定“数字鹤城”建设，坚持场景牵引、应用优先，统筹数字产业化、产业数字化，以数字经济激活振兴新引擎。齐齐哈尔市数据局党组书记、局长杨海鲲介绍，“齐齐哈尔积极布局算力基础设施，主动对接头部算力企业，夯实数字底座。依托绿电、冷凉气候优势，全市完善数据要素供给，组建数据产业技术创新联盟，深化校地产教融合，联合搭建数智技术实验室，培育数字产业生态。",
+        "time": "12:25",
+        "title": "20余名缅甸华裔青年博主在云南普洱探寻茶咖交融文旅新貌",
+        "summary": "中新网云南普洱11月29日电 (王薇娜黄兴鸿)28日，20余名参加2026年“侨见彩云南·Young帆正当时”缅甸华裔青年新媒体博主采风活动的缅甸华裔走进云南普洱，沉浸式探访“世界茶源”与“中国咖啡之都”，以侨的视角用镜头记录普洱茶咖文旅、乡村振兴的鲜活图景。地处滇西南的普洱市，与越南、老挝、缅甸接壤，是普洱茶原产地和主要产区之一，亦是中国最大的咖啡产地。当日，缅甸华裔博主走进普洱市宁洱哈尼族彝族自治县那柯里，触摸茶马古道历史文脉，感受文旅融合发展新面貌。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739435.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739540.shtml"
       },
       {
-        "time": "21:19",
-        "title": "广西北海全域文旅消费地图上线百万消费券同步投放",
-        "summary": "中新网北海11月28日电(翟李强)11月28日，依托广西壮族自治区第十六届运动会当前赛事热度持续升温契机，北海全域文旅消费地图正式上线，北海文旅消费季同步启动。活动投放百万级文旅消费券，覆盖景区门票、酒店住宿、出行打车等高频消费场景，以惠民举措激活文旅消费活力。据介绍，北海全域文旅消费地图由北海市旅游文体局联合高德地图平台打造，整合当地热门景区、特色民宿、地道美食三大主题场景，同步推出6条精品自驾主题线路，串联北海市“吃、住、行、游、购、娱”优质文旅资源，是一个可导航、可查询、可体验、可消费的动态智慧文旅服务平台。",
+        "time": "12:18",
+        "title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+        "summary": "中新网北京11月29日电(记者邵萌)11月29日，中央机关及其直属机构2027年度考试录用公务员公共科目笔试正式开考。今年国考依然热度不减，数据显示，2027年国考共有345万人通过用人单位资格审查，通过资格审查人数与录用计划数之比约为97∶1。与往年不同的是，本次国考在报名程序上增加了实名实人认证，矛头直指“公考围岗”。近年来，考公热度不断攀升。2027年国考报名，多个岗位出现超千人竞争一岗的现象。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739430.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml"
       },
       {
-        "time": "21:01",
-        "title": "（走进中国乡村）湖南千年宁乡栀子“链”出富民产业",
-        "summary": "中新社长沙11月28日电题：湖南千年宁乡栀子“链”出富民产业初冬时节，湖南长沙宁乡市喻家坳乡近万亩栀子迎来采收季，房前屋后、田边地角、山间坳谷里，处处可见村民忙碌摘果的身影。“鲜果采摘下来，烤干后可以作为药材销售，也能用于提取色素、精油。”该乡喻家坳村旭达种植基地负责人严斌介绍，采收季每天可采鲜果约6000斤(一斤500克)，今年总产量约40万斤。该基地带动100多户农户散种栀子，面积近2000亩，农户亩均增收近万元人民币。",
+        "time": "11:53",
+        "title": "那4米不能占！消防通道上锁酿悲剧勿给生命通道设“堵局”",
+        "summary": "小区消防通道大门夜间上锁，救护车抵达后迟迟无法入场，最终酿成悲剧。近日，长沙开福法院审结了一起因小区物业未及时打开消防通道延误救治的案件。王某系某小区的业主。2025年4月某日凌晨4时许，王某在家中突发疾病。4时13分，家属立即拨打120急救电话求救。4时20分，120急救车辆抵达小区东门，该大门为消防通道出入口，但大门处于上锁状态，急救车辆及医护人员无法进入。直至4时26分，物业工作人员才赶到现场将大门打开。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739412.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739536.shtml"
       },
       {
-        "time": "20:58",
-        "title": "创意视频 | 一地三区，河北亮底牌啦",
-        "summary": "视频：创意视频 | 一地三区，河北亮底牌啦来源：冀云坚持把“一地三区”作为引领河北发展的定向标，加快建设全国现代商贸物流重要基地‌、产业转型升级试验区、新型城镇化与城乡统筹示范区、京津冀生态环境支撑区。这不是另起炉灶，而是迭代升级，是河北把手里已经攥着的底牌，郑重亮出来。大道至简，实干为要。目标已明，接下来的就是一个“干”字。2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
+        "time": "11:51",
+        "title": "在“世界佤乡”云南沧源为幸福“加码”",
+        "summary": "中新网云南临沧11月29日电题：在“世界佤乡”云南沧源为幸福“加码”清晨的雾还压在茶树上，勐董镇帕良村的非遗传习工坊内，织娘已经坐定，佤锦上的云纹一寸寸往前长；几十公里外的永和口岸，货车有序缓缓驶过国门。在位于中缅边境的云南省临沧市沧源佤族自治县，幸福的模样就藏在一片茶叶、一匹佤锦和一座口岸里。11月24日至27日，由中共云南省委宣传部、云南省社会科学界联合会共同主办的2026年“云南社科专家沧源行”集中调研咨询活动在临沧市沧源佤族自治县举行。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739413.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739529.shtml"
       },
       {
-        "time": "20:55",
-        "title": "何以“文商旅”？",
-        "summary": "可以是看完一场演出，去街边夜市大快朵颐；可以是完成一场赛事，带全家在周边逛上几天；还可以是循着一道特色美食，走进一条老街，感受不一样的城市烟火……如今，人们不再满足于匆匆打卡，而是希望一趟旅行拥有更多体验。对于一座城市而言，如何让文化、商业、旅游相互借力，让游客有得看、有得玩、有得逛，成为激发内需潜力、拓展消费空间的新课题。一条街，怎么逛出新意？ -->从商圈到街区，从剧场到景区，各地都在探索文商旅融合的新路径。",
+        "time": "11:23",
+        "title": "河北滦州：一“丑”扭出乡土韵 40载守得“秧歌春”",
+        "summary": "中新网唐山11月29日电题：河北滦州：一“丑”扭出乡土韵 40载守得“秧歌春”锣鼓点骤然加紧，一名丑角踩着碎步登台，肩膀耸动，胯部扭得夸张而俏皮。随着丑角的诙谐亮相，台下顿时喝彩声不断。这是国家级非物质文化遗产代表性项目秧歌(滦州地秧歌)中最受群众喜爱的丑角表演片段之一。台上这位将观众逗得开怀大笑的表演者名叫刘永建，是滦州地秧歌河北省级代表性传承人。40年光阴，他从台下看热闹的普通观众，成长为舞台上的秧歌名角，如今又成为给秧歌“守家底”的人。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739411.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739520.shtml"
       },
       {
-        "time": "20:53",
-        "title": "2026南迦巴瓦文化艺术交流月“幸福舞台·活力林芝”村 T·乡村服饰风情秀专场举行",
-        "summary": "中新网拉萨11月28日电 (李林)27日，“幸福舞台·活力林芝”百姓大舞台城市文化活动之“村 T·乡村服饰风情秀”专场在西藏林芝市工布公园民族团结广场举行。活动在墨脱县格当乡文艺队的开场舞中拉开帷幕。随后，7支村文艺队伍轮番登台，以文艺形式讲述乡村发展的生动故事。波密的四季丰收、工布江达的古道记忆、朗县搬迁后的安居生活、察隅边境村寨的守边固边等，集中展现了林芝乡村振兴的鲜活图景。此次活动，通过现场评委评分、线上投票等形式选出了“村韵林芝·艺展风采”优秀节目。",
+        "time": "11:22",
+        "title": "三亚文旅市场持续升温迎来暖冬“黄金窗口”",
+        "summary": "中新网三亚11月29日电(郑虹月)岁末临近，三亚进入一年中气候最为宜人的旅游黄金期。当前，三亚市旅游发展局以“三亚正当季·全城即现场”为主题，集中推出演艺、影视、体育赛事等活动，叠加景区酒店惠民套餐、免税消费补贴以及票根联动优惠，催生“观演观赛+滨海度假”的新型出游模式，拉动冬春文旅市场持续升温。冬季三亚平均气温约24℃，温暖的海水、充足的日照，为滨海度假创造了良好的自然条件。据悉，三亚今年第四季度共安排大型活动超150场，各类文体活动不再局限于剧场、赛场内部，逐步向景区、商圈、免税城等城市公共空间延伸，整座城市变身沉浸式度假现场，吸引全国各地游客赴鹿城打卡体验。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739405.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739519.shtml"
       },
       {
-        "time": "20:52",
-        "title": "文明探源新进展！专家解码“何以岭南”｜文化中国行",
-        "summary": "视频：文明探源新进展！专家解码“何以岭南”｜文化中国行来源：南方+我们常谈“何以中国”，但行走在岭南大地上的人们，是否有想过“何以岭南”？11月27日，“古粤溯流——早期岭南探源工程第一阶段成果展”在广东省博物馆三楼展厅一开幕。展览汇集362件/套文物，分“时代使命岭南探源”“脉络梳理文明拼图”“精工利器格物致知”三部分，依次回应关于早期岭南的追问。日前，记者采访广东省文物考古研究院院长曹劲、广东省文物考古研究院先秦考古研究所所长刘锁强、广州市文物考古研究院院长张强禄及展览策展人王艳蓉，解读展览背后的考古和学术征程。",
+        "time": "11:19",
+        "title": "（乡村行·看振兴）贵州妥乐：千年银杏树游客来赏金",
+        "summary": "中新网贵州盘州11月29日电 (记者张伟)连日的冬日暖阳下，贵州省盘州市石桥镇妥乐村仿若“金色王国”：千年古银杏树群满目金黄、落叶铺金。海内外游客慕名前来观赏银杏叶，沉浸式感受古村美景。妥乐村被誉为“世界古银杏之乡”，有古银杏树1450余株，树龄最长的超过1500年，为迄今世界上发现个体最大、历史最久、种群最集中、生长密度最高、保存最完整的古银杏树群落，形成“村在林中、人居树下”的独特格局。“千年古银杏树如今是名副其实的‘摇钱树’，众多村民因为银杏树，在家门口吃上了‘旅游饭’。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739410.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739526.shtml"
       },
       {
-        "time": "20:49",
-        "title": "以赛促学 2026年哈尔滨市学生科技作品展示大赛开赛",
-        "summary": "中新网哈尔滨11月28日电 (记者韩雪)11月28日，2026年哈尔滨市学生科技作品展示大赛暨科学教育“做中学”实践活动市级现场比赛在哈尔滨市松南学校举行。本次比赛以“科技创新点亮未来”为主题，集中展示全市中小学科学教育“做中学”领航行动的阶段性成果。 -->本次比赛设“做中学”实践类和科技竞技类两大板块、共12个赛项。“做中学”实践类围绕生命健康、生态环境等六大主题，设科技发明创造、信息技术应用、科技实践活动三类项目；",
+        "time": "11:09",
+        "title": "多地公交不再逢站必停 “响应式停靠”如何提升公交效率",
+        "summary": "说到公交车，很多人的传统印象还是逢站必停。而这几年国内一些地方已经陆续开始探索、推广公交车的“响应式停靠”，乘客通过车上的按钮发出下车信号，对于没有人上下车的站点，司机可以越站不停。12月1日，这种“响应式停靠”将在浙江杭州的公交车上全面推行。沿途减少停靠，公交车能快多少？乘车体验有什么不同？降本增效的成果又怎么样？在今年12月1日全面实施之前，杭州公交的“响应式停靠”已经从2022年开始逐步试点推行。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739400.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739523.shtml"
       },
       {
-        "time": "20:48",
-        "title": "第七届“用英语讲中国故事大会”在北京启动架起文明互鉴之桥",
-        "summary": "中新网北京11月28日电 (记者陈杭)第七届“用英语讲中国故事大会”27日在清华大学启幕。本届大会设置大学组、来华留学生组、海外组三大组别，广邀全球青年学子，以语言为纽带、以故事为载体，鼓励青年讲述他们心中的中国故事，以青春力量推动中外青少年民心相通、深化世界文明交流互鉴。中国教育国际交流协会会长田学军结合全球文明倡议指出，语言是沟通世界的桥梁，故事是文明对话的纽带。“用英语讲中国故事大会”正是落实中外人文交流合作的实践载体，并已成长为中外青年同讲中国故事、促进文明互鉴的重要平台。",
+        "time": "10:59",
+        "title": "捐笔爱心款、扫个充电桩……银行卡竟被月月扣保费→",
+        "summary": "扫码骑个共享单车，花了6毛钱，却被悄悄买了一份每月扣费173元的保险；在网上献个爱心，给生病的孩子捐了十块钱，几天后，银行卡里却被扣走了一百多元的保费……本来只是骑车、捐款，怎么就多出了保单，还被扣了保费？ -->近日，国家金融监督管理总局办公厅下发《关于保险不当销售有关问题的通报》，列举了八类典型的保险不当销售行为。其中，“消费者不知情被开通保险”问题被重点点名，该如何治理这种无孔不入的保险销售套路？",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739399.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739518.shtml"
       },
       {
-        "time": "20:47",
-        "title": "田间直播AI带货北京市政协助力“村播”",
-        "summary": "中新网北京11月28日电 (记者程小路)“欢迎各位来大美房山，从登山步道上山看日出，尝尝香甜的柿子，喝一杯柿子咖啡……”北京康蔬源种植专业合作社的一处蔬菜大棚里，田间溯源直播为农产品和乡村美景“带货”。几公里外，石楼镇新农人电商直播基地同时进行数场不同品类的直播，展示房山非遗美食“苏造酱”及各种特色产品。近日，北京市政协乡村治理委员工作室在房山区石楼镇举办“寻美京郊·家乡推荐官”交流活动。政协委员走进上述“村播”现场，与来自房山、怀柔、延庆等区的新农人、乡村创客及行业协会代表等交流经验，从直播带货说开去，共话乡村振兴新途径。",
+        "time": "10:47",
+        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
+        "summary": "中新网宁德11月29日电 (记者叶茂)28日，宁德市第二届“宁聚英才·智汇闽东”乡村创业大赛决赛在福建省宁德市蕉城区举行，20个历经初赛、复赛突围的优质项目同台比拼，展现闽东乡村创业的多元活力与创新潜力。作为大赛评委组组长，福建省政协提案委员会副主任、宁德师范学院原党委书记夏良玉表示，赛场就是舞台，比赛也是交流，入围决赛的20个项目扎根田间地头，深耕非遗文旅，拥抱数字新业态，兼具泥土气息与科技含量。",
         "source": "中国新闻网",
         "tags": [
           "社会",
           "中国新闻网"
         ],
-        "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739396.shtml"
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739513.shtml"
       }
     ],
     "sports": [
+      {
+        "time": "12:30",
+        "title": "国际乒联混团世界杯中国队取得“开门红”",
+        "summary": "新华社成都11月29日电在刚刚结束的2026年国际乒联混合团体世界杯小组赛中，卫冕冠军中国队以8:1击败巴西队，取得“开门红”。本届赛事共有20支球队参加，分为两个小组进行循环赛。各小组前八名将进入第二阶段排位赛，其中小组前两名队伍将进行半决赛争夺。中国队在此前三届赛事中均夺得冠军。“考生雇人假报名挤走对手”，“公考围岗”如何治？2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
+        "source": "中国新闻网",
+        "tags": [
+          "体育",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739545.shtml"
+      },
+      {
+        "time": "06:37",
+        "title": "WCBA：山西队再胜上海队以不败战绩领跑联赛",
+        "summary": "中新社太原11月28日电 (记者胡健)2026-2027赛季中国女子篮球联赛(WCBA)常规赛第六轮，山西竹叶青酒女篮在主场以80比58大胜上海浦发银行女篮，将开季连胜场次扩大到六场，是本赛季唯一未尝败绩的球队。本场比赛，从首节18比14，到三节52比42，山西队全程未让对手反超。山西队此役4人得分上双：外援科蒂·麦克马洪拿到全队最高的18分，外援奎因·埃格博贡献14分13篮板，霍俊彤得到14分，其中三分球4投3中，台湾球员林育庭得到12分。",
+        "source": "中国新闻网",
+        "tags": [
+          "体育",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739468.shtml"
+      },
       {
         "time": "23:47",
         "title": "中国队晋级2027年世界棒球12强赛正赛",
@@ -1551,28 +1583,6 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739388.shtml"
-      },
-      {
-        "time": "20:00",
-        "title": "22国留学生齐对弈中国北疆",
-        "summary": "中新社哈尔滨11月28日电 (记者王妮娜)11月28日，2026首届黑龙江省高校留学生象棋年度嘉年华在哈尔滨举办，来自22个国家的近80名留学生现场对弈。此次赛事采用五轮积分编排制。比赛现场，在东北农业大学攻读汉英国际教育专业的俄罗斯留学生李山(中文名)在第一轮比赛中第一个完成比赛，靠一招“当头炮”战胜对手。他说，“中国象棋蕴含了丰富的文化内涵。”他已将参赛经历告诉父母，父母表示等他回到俄罗斯后要请他教授中国象棋。",
-        "source": "中国新闻网",
-        "tags": [
-          "体育",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739366.shtml"
-      },
-      {
-        "time": "18:52",
-        "title": "300余名青少年齐聚庐山西海展开匹克球竞技",
-        "summary": "中新网九江11月28日电 (熊锦阳)11月28日，2026“李宁杯”中国匹克球巡回赛青少年总决赛(CPC-J280)在庐山西海全民健身中心开赛。作为本赛季CPC青少年系列赛事的收官之战，来自全国各地的300余名青少年匹克球好手齐聚西海湖畔，向着年度最高荣誉发起冲击。本次总决赛由国家体育总局网球运动管理中心、中国网球协会主办，是当前国内规格最高、竞技水平最强、规模最大的青少年匹克球赛事，也是全国首场落地国家5A级旅游景区的青少年匹克球全国总决赛。",
-        "source": "中国新闻网",
-        "tags": [
-          "体育",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739335.shtml"
       }
     ],
     "entertainment": [
@@ -1623,7 +1633,7 @@
       {
         "time": "00:00",
         "title": "旅行新蜜蜂任胤蓬黄鲲齐聚围炉煮茶联欢会",
-        "summary": "娱乐新鲜派1月19日报道春节来临之际，网易娱乐邀请旅行新蜜蜂与音乐好友任胤蓬、黄鲲相聚一堂， 围炉煮茶，闲话人生。限定版“慢慢儿~飞” 乐队现场组建，攒局人蒋敦豪隔空连线，一起为网友带来一场欢乐的兔年新春mini 联欢会，果然是音乐圈喜剧人没错了。快来参与这场新春联欢，一起整活过大年！旅行新蜜蜂任胤蓬黄鲲齐聚围炉煮茶联欢会 （来源：娱乐新鲜派）雪姐故事多 2026-11-27 07:04:00车马点兵V 2026-11-27 20:28:21顧凰peony 2026-11-27 03:16:33忘记的太多 2026-11-28 07:18:13小木屋动漫 2026-11-27 12:29:43阿虹在农村 2026-11-27 13:18:42车马点兵V 2026-11-27 15:31:09阿胖的摆烂日记 2026-11-28 09:10:51叫我老周呀 2026-11-26 18:55。",
+        "summary": "娱乐新鲜派1月19日报道春节来临之际，网易娱乐邀请旅行新蜜蜂与音乐好友任胤蓬、黄鲲相聚一堂， 围炉煮茶，闲话人生。限定版“慢慢儿~飞” 乐队现场组建，攒局人蒋敦豪隔空连线，一起为网友带来一场欢乐的兔年新春mini 联欢会，果然是音乐圈喜剧人没错了。快来参与这场新春联欢，一起整活过大年！旅行新蜜蜂任胤蓬黄鲲齐聚围炉煮茶联欢会 （来源：娱乐新鲜派）雪姐故事多 2026-11-27 07:04:00归季综艺 2026-11-28 12:22:05飞驰追梦 2026-11-29 04:41:09顧凰peony 2026-11-27 03:16:33车马点兵V 2026-11-27 20:28:21忘记的太多 2026-11-28 07:18:13小木屋动漫 2026-11-27 12:29:43阿胖的摆烂日记 2026-11-28 09:10:51阿虹在农村 2026-11-27 13:18:4。",
         "source": "网易娱乐",
         "tags": [
           "娱乐",
@@ -1634,7 +1644,7 @@
       {
         "time": "00:00",
         "title": "年终述职报告｜赵磊回顾新专巡演趣事",
-        "summary": "网易娱乐专稿1月18日报道网易娱乐“搞快乐，我们是认真的”年终主题季来袭，《年终述职报告》（艺人版）第五集上线。今年专注于新专辑与巡演的歌手赵磊，回顾了珍藏的音乐记忆。新EP《恋爱庸才》中哪首歌最适合深夜emo听？今年联系最多的圈内好友是谁？KTV唱得最多的一首歌是？报告已送达，各位观众请查收！年终述职报告｜赵磊回顾新专巡演趣事 （来源：网易娱乐专稿）追星雷达站 2026-11-29 04:37:53仙味少女心 2026-11-29 04:02:37影视情报室 2026-11-29 03:47:23贺南星 2026-11-28 12:25:28美姐电影 2026-11-28 09:12:46行者看剧 2026-11-28 12:50:57影中见影 2026-11-26 09:13:56爱生活的坤 2026-11-28 09:00:48橘子小猫剧 2026-11-27 08:53:16原梦。",
+        "summary": "网易娱乐专稿1月18日报道网易娱乐“搞快乐，我们是认真的”年终主题季来袭，《年终述职报告》（艺人版）第五集上线。今年专注于新专辑与巡演的歌手赵磊，回顾了珍藏的音乐记忆。新EP《恋爱庸才》中哪首歌最适合深夜emo听？今年联系最多的圈内好友是谁？KTV唱得最多的一首歌是？报告已送达，各位观众请查收！年终述职报告｜赵磊回顾新专巡演趣事 （来源：网易娱乐专稿）新浪财经 2026-11-29 12:24:41我爱大绍兴 2026-11-29 10:33:14贺南星 2026-11-28 12:25:28影中见影 2026-11-26 09:13:56清风电影记 2026-11-28 20:01:45清风电影记 2026-11-27 19:25:00财经时间官方 2026-11-27 17:04:04片场小王 2026-11-25 18:50:10央视新闻客户端 2026-11-28 16:45:0。",
         "source": "网易娱乐",
         "tags": [
           "娱乐",
@@ -1645,7 +1655,7 @@
       {
         "time": "00:00",
         "title": "年终述职报告｜檀健次分享年度最过瘾舞台",
-        "summary": "娱乐新鲜派1月13日报道网易娱乐“搞快乐，我们是认真的”年终主题季来袭，《年终述职报告》（艺人版）第五集上线。在表演、唱跳各领域都给大家留下深刻印象的檀健次，分享了今年的感动瞬间。《猎罪图鉴》是今年演得最怎样的一部戏？今年完成得最过瘾的是哪一个舞台？网上冲浪时刷到关于自己最有趣的梗是什么？报告已送达，各位观众请查收！年终述职报告｜檀健次分享年度最过瘾舞台 （来源：网易娱乐专稿）露珠聊影视 2026-11-28 22:50:51悠悠说世界 2026-11-29 04:36:11娱论空间 2026-11-29 00:00:00脑洞编剧小剧场 2026-11-28 00:11:38上班摸鱼一级选手 2026-11-28 00:23:17念而不见e 2026-11-27 08:50:32星知道STAR 2026-11-28 22:34:48猫在思考人生 2026-11-28 12:25:09半熟。",
+        "summary": "娱乐新鲜派1月13日报道网易娱乐“搞快乐，我们是认真的”年终主题季来袭，《年终述职报告》（艺人版）第五集上线。在表演、唱跳各领域都给大家留下深刻印象的檀健次，分享了今年的感动瞬间。《猎罪图鉴》是今年演得最怎样的一部戏？今年完成得最过瘾的是哪一个舞台？网上冲浪时刷到关于自己最有趣的梗是什么？报告已送达，各位观众请查收！年终述职报告｜檀健次分享年度最过瘾舞台 （来源：网易娱乐专稿）露珠聊影视 2026-11-28 22:50:51悠悠说世界 2026-11-29 04:36:11青杉依旧啊啊 2026-11-29 08:19:37韩小娱 2026-11-29 09:27:25娱论空间 2026-11-29 00:00:00脑洞编剧小剧场 2026-11-28 00:11:38听听FM 2026-11-28 23:04:11娱乐事件不停更 2026-11-29 10:10:09便利店在逃饭团 。",
         "source": "网易娱乐",
         "tags": [
           "娱乐",
@@ -1656,7 +1666,7 @@
       {
         "time": "00:00",
         "title": "INTO1-刘彰谈年度最爱演出现场",
-        "summary": "网易娱乐专稿12月30日报道网易娱乐“搞快乐，我们是认真的”年终主题季来袭，《年终述职报告》（艺人版）第二集上线。在Bilibili跨年晚会“2022最美的夜”后台，INTO1- 刘彰分享自己今年的高能时刻。《生人勿进》是今年唱得最怎样的一首歌？今年印象最深刻的现场是哪一场？今年直播中最高能的时刻是什么时候？报告已送达，各位观众请查收！年终述职报告｜INTO1-刘彰谈年度最爱演出现场 （来源：网易娱乐）艾米音乐 2026-11-24 13:29:52探山城 2026-11-24 11:58:55悠悠说世界 2026-11-29 04:36:11奇奇一麦 2026-11-28 10:51:18花朵音乐课 2026-11-28 15:18:06CG世界 2026-11-26 11:08:31无敌暴龙战士2 2026-11-28 07:01:15街上的行人很刺眼 2026-11-28 01:4。",
+        "summary": "网易娱乐专稿12月30日报道网易娱乐“搞快乐，我们是认真的”年终主题季来袭，《年终述职报告》（艺人版）第二集上线。在Bilibili跨年晚会“2022最美的夜”后台，INTO1- 刘彰分享自己今年的高能时刻。《生人勿进》是今年唱得最怎样的一首歌？今年印象最深刻的现场是哪一场？今年直播中最高能的时刻是什么时候？报告已送达，各位观众请查收！年终述职报告｜INTO1-刘彰谈年度最爱演出现场 （来源：网易娱乐）韩小娱 2026-11-29 09:27:25奇奇一麦 2026-11-28 10:51:18亿欧 2026-11-29 11:48:02广州交通电台 2026-11-29 10:02:43问影 2026-11-29 13:31:12花朵音乐课 2026-11-28 15:18:06老白者乎 2026-11-29 02:18:37CG世界 2026-11-26 11:08:31无敌暴龙战士。",
         "source": "网易娱乐",
         "tags": [
           "娱乐",
@@ -1801,6 +1811,28 @@
     ],
     "education": [
       {
+        "time": "11:47",
+        "title": "文艺并重、素养为先 2027年艺术类专业省级统考陆续开考",
+        "summary": "2027年艺术类专业省级统考陆续开考，按照各地考试安排，部分省份统考将持续到2027年1月中下旬。艺术类专业省级统考是由各省级招生考试机构针对艺术类考生组织的统一考试，目前，大部分院校直接使用省级统考成绩作为专业成绩，仅有33所高校的部分艺术类专业保留了校考，考生需要在省级统考成绩合格的基础上，才有资格参加校考。北京电影学院院长扈强：省级统考，核心是考查考生是否具备接受艺术类专业高等教育所需的基础素质与基本条件，统考成绩也是高校艺术类专业招生录取的重要依据。",
+        "source": "中国新闻网",
+        "tags": [
+          "教育",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739535.shtml"
+      },
+      {
+        "time": "08:44",
+        "title": "多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？",
+        "summary": "近期有多所高校通过发布倡议、提供配套措施等方式，帮助学生做好手机管理。其中，“无手机自习室”相当受欢迎。比如在北京工业大学通州校区，无手机自习室活动发起1小时内，50个名额便被一抢而空。很多同学都觉得感受到了久违的学习氛围，因为不光我一人不用，是身边的人都不用手机和电子产品了，心自然就沉下来了，学习效率也提高了。 -->说来也有意思，都是让手机离开视线，学校强制收，很多同学其实不情不愿；现在自愿交，反而名额得靠抢，算是一种可以理解的小小叛逆。",
+        "source": "中国新闻网",
+        "tags": [
+          "教育",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739478.shtml"
+      },
+      {
         "time": "18:54",
         "title": "辽宁非遗首次走进东北大学精准对接艺术教学实践",
         "summary": "中新网沈阳11月28日电 (记者韩宏)“文润冬日雪舞歌飞”——辽宁非遗走进东北大学活动，28日至29日亮相东北大学何世礼教学馆。本次活动由辽宁省公共文化服务中心联合东北大学策划举办，围绕“非遗正青春”主题，汇聚辽宁省14市的48项非遗代表性项目、近百位非遗代表性传承人集中展示。活动致力于打破传统技艺“可观可触却遥远”的壁垒，将非遗资源转化为青年学子笔下的灵感、心中的体悟和脑中的创意，涵养深厚的文化认同，推动古老非遗在菁菁校园实现创造性转化、创新性发展，让千年文脉在青春力量中生生不息。",
@@ -1887,147 +1919,136 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/edu/2026/11-27/10738640.shtml"
-      },
-      {
-        "time": "11:16",
-        "title": "北大探索“师生共创”：学生当CEO，跨越成果转化“死亡谷”",
-        "summary": "老师找合伙人、学校对接资源、学生推动落地北京大学创新创业学院探索创业教育新路径师生共创跨越成果转化“死亡谷”2025年上半年，一家由北京大学博士生担任CEO、导师杜鹏担任首席科学家的生物技术公司，完成了数千万元融资。另一条赛道上，北京大学物理学院学生创办的寒序科技今年11月5日官宣融资数亿元。两个案例，一条路径。北京大学创新创业学院院长刘德英将其概括为“科创”与“师生共创”。高校双创教育究竟该做什么？",
-        "source": "中国新闻网",
-        "tags": [
-          "教育",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/edu/2026/11-27/10738617.shtml"
-      },
-      {
-        "time": "10:07",
-        "title": "给校园App瘦身，要把选择权还给师生",
-        "summary": "近日，“校园App臃肿”的话题冲上热搜，仅微博平台的相关话题阅读量就接近1亿。打开一些大学生的手机桌面，从饮水、洗衣到请假、签到，各类专属校园App足足占满一整屏。看似各司其职的数字化工具，却让部分学生疲于切换、苦不堪言。如何给“臃肿”的校园App“瘦身”，让便利的校园服务真正惠及每一名师生？ -->其实，如今一些受到学生诟病的校园App，曾是高校数字化建设的有力推手。校园信息化前，处理各项事务，需要烦琐的线下流程，而校园App的推出，让“办事不出宿舍”成为现实，是高校治理中不容忽视的探索。",
-        "source": "中国新闻网",
-        "tags": [
-          "教育",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/edu/2026/11-27/10738558.shtml"
       }
     ],
     "auto": [
       {
-        "time": "23:17",
-        "title": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验",
-        "summary": "据博主 @汽车志今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。 据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布。品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验。 此外，宝马 ALPINA 标志性车身配色、20 辐轮毂、椭圆形双出排气、经典车身装饰线条都将得到传承。",
+        "time": "13:00",
+        "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
+        "summary": "据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。 这名知情人士称，三星计划在拉斯维加斯举办的国际消费电子展上展出该机器人。人形机器人赛道如今竞争日趋激烈，参与者包括宇树科技、特斯拉，以及现代集团旗下的波士顿动力。 早在今年 7 月，三星就成立了机器人体验事业部（RX），该部门直接向联席 CEO 卢泰文（TM Roh）汇报，统筹机器人研发、长期战略和商业化落地，本次新品发布正是该部门成立之后的重要动作。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/025.htm"
+        "url": "https://www.ithome.com/1/034/088.htm"
       },
       {
-        "time": "22:57",
-        "title": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万",
-        "summary": "据新浪汽车，在 2026 广州车展，长安汽车品牌部总经理赵春艳透露 2026 年长安出海规模将突破 100 万辆。 出海业务上，长安已完成年初出海目标，1‑10 月长安海外销量 83 万辆，同比增长 58.7%， 预计全年海外销量突破 100 万。采用多品牌分层出海，阿维塔主攻高端、深蓝面向科技年轻群体，长安启源与 V 标燃油车覆盖主流市场。 此外， 长安计划到 2030 年，长安海外销量突破 200 万辆，海外销量占比 50%。",
+        "time": "12:42",
+        "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
+        "summary": "据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。 这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了全面现代化改造。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/023.htm"
+        "url": "https://www.ithome.com/1/034/087.htm"
       },
       {
-        "time": "21:59",
-        "title": "上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型",
-        "summary": "麻辣车评官方微博今日发文称，在 2026 广州车展上，上汽奥迪营销事业部副总经理谢施奇接受媒体采访时表示，上汽奥迪对 Momenta 的要求最高 —— 既要智能，也要安全和操控；R7 因激光雷达、后轮转向、quattro 四驱及从中国场景定义底层架构而差异化。 谈到奥迪 E7X 车型，他表示目前新车带 R7 已经能够实现端到端、极限泊车可用；并已申请 L3 路测，法规允许后将首批落地， 成为奥迪全球首个 L3 车型，也会是 Momenta 首发的 L3。",
+        "time": "12:30",
+        "title": "宝马重申不支持苹果 CarPlay Ultra：希望用户数据留在自家系统内保障安全",
+        "summary": "宝马去年就明确表态，没有计划支持苹果的 CarPlay Ultra 平台，评价该平台“没有那么吸引人”。 本周在一次新采访中，这家车企重申该决定，称背后核心考量是将用户数据留在企业内部，以此实现更高的安全性。 2025 年 9 月的一场媒体活动上，宝马用户界面与用户体验开发高级副总裁斯特凡 · 杜拉赫（Stephan Durach）被问及 CarPlay Ultra 时说道：“就我目前看到的情况而言，它并没有那么亮眼。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/016.htm"
+        "url": "https://www.ithome.com/1/034/084.htm"
       },
       {
-        "time": "21:55",
-        "title": "联想来酷外骨骼机器人行者 ONE 开售：穿戴式助行设备、1.8kg 镁合金机身，6999 元",
-        "summary": "联想来酷外骨骼机器人行者 ONE 今日正式开售， 售价 6999 元。 这款产品是一款面向老人出行、户外徒步、上下楼锻炼场景的穿戴式助行设备，采用 1.8kg 镁合金机身，帮助缓解下肢行走负担。 动力方面，来酷行者 ONE 采用双髋独立驱动设计，单边输出 19N·m、双边合计 38N·m 峰值扭矩，峰值功率达 900W，助行效率 ≥45%，可在爬楼、户外登山等场景下降低体能消耗。 机身结构上，产品前后活动角度 ≥170°、侧向活动角度 ≥20°，反向阻尼来酷行者 ONE 标配 2×3000mAh 可拆卸双电池，双电池下续航可达 8 小时，单电池 3 档助力下约 3 小时；",
+        "time": "12:19",
+        "title": "宝马 BMW 5 系曜影限量版新车官图发布，全国限量 2,000 台",
+        "summary": "宝马中国官方微博今日放出了 BMW 5 系曜影限量版官图， 新车全国限量 2,000 台。 BMW 国产车型中首次涂装个性化定制磨砂深灰色车漆，凸显车身线条力量感。 BMW 5 系长轴距版车型首次应用个性化定制 Merino 真皮内饰，天然细腻纹理与层次丰富的双色设计。 IT之家查询获悉，在 11 月 27 日开幕的 2026 广州车展上，宝马 5 系曜影限量版正式亮相。新车基于在售宝马 5 系打造，对外观和内饰进行了专属调整升级。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/015.htm"
+        "url": "https://www.ithome.com/1/034/082.htm"
       },
       {
-        "time": "21:33",
-        "title": "用时三年，广汽丰田铂智品牌完成 20 万台交付",
-        "summary": "广汽丰田今日宣布铂智品牌第 20 万台圆满交付，车主为马拉松全国纪录保持者丰配友。 IT之家注意到，广汽丰田新能源品牌铂智在 2023 广州车展首日发布，首款纯电车型铂智 4X 同步上市， 至今已经三年。目前，铂智系列有铂智 7、铂智 3X、铂智 4X 等车型，建议零售价分别为 16.98 万元起、10.98 万元起以及 17.98 万元起。 广汽丰田还在 2026 广州车展上公开了智能泊车辅助事故赔付数据，铂智系列智能泊车辅助累计使用 1,064 万次，发生事故 485 起，事故发生率 0.005%。",
+        "time": "11:53",
+        "title": "主机硬件装入 3D 打印外壳，创作者将 Xbox 360 改装为掌机",
+        "summary": "有人造出了一台 Xbox 360 掌机，而且并不是在现代便携设备上用模拟器运行 Xbox 360 游戏。 IT之家注意到，这个个头夸张的作品，搭载原汁原味的 Xbox 360 主机硬件，被重新封装在 3D 打印定制外壳里，自带屏幕、操控组件和供电模块。称它“便携”多少有点勉强，但能看到这样的作品诞生，实在让人眼前一亮。 知名 Youtube 创作者彼得 · 克内特（Peter Knetter）此前就改造过便携版 PS4、任天堂 64，还有《刺猬暗影》专属便携 GameCube。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/013.htm"
+        "url": "https://www.ithome.com/1/034/078.htm"
       },
       {
-        "time": "20:55",
-        "title": "轻轻薄薄：荣耀 Life 自带线充电宝 148 → 108 元，支持 iPhone Air 满速充电",
-        "summary": "荣耀 HONOR Life 闪电充电配备数显屏 + 自带线，支持 22.5W 快充。 今日支持政府补贴后，皆为近期好价： 10000mAh 尺寸：高 111.5mmx 宽 70mmx 厚 16.6mm， 重量 200g。 日常 148 元，今晚 108 元即可入手： 京东荣耀亲选自带线移动电源 10000mAh 22.5W 加购物车 1 件直达链接京东凑单品下单后可立即退款加购物车 1 件直达链接 20000mAh 尺寸：高 113.5mm× 宽 71.3mm× 厚 29.4mm，重量 330g。",
+        "time": "11:00",
+        "title": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务",
+        "summary": "零跑汽车官方微博今日宣布，零跑 D19 整装集结， 将执行神舟二十三返回搜救保障任务。 据IT之家此前报道，零跑汽车旗下 D 系列首款车型 —— 零跑 D19 在今年 4 月 16 日正式上市并开启交付，官方指导价格区间为 21.98-26.98 万元。 作为品牌旗舰级产品，D19 基于 LEAP 4.0 技术架构打造，定位大型 SUV，提供 6 座与 7 座两种空间布局。整车尺寸为 5252/1995/1780mm，轴距达 3110mm，侧面采用纯平侧窗、隐藏式门把手及曲面车身设计，全系标配 21 英寸多规格轮圈。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/034/005.htm"
+        "url": "https://www.ithome.com/1/034/074.htm"
       },
       {
-        "time": "19:59",
-        "title": "上汽 MG 称在华停产燃油车不代表停止内燃机研发，欧洲市场仍需要",
-        "summary": "“麻辣车评官方微博”今日发文，2026 广州车展，上汽 MG 品牌事业部总经理陈萃在接受媒体采访时表示，MG 在中国市场停产纯燃油车、全面聚焦新能源， 但不代表会停止内燃机研发，因为在欧洲的混动技术仍需要发动机，发动机做不好混动也卖不好。 据其介绍，上汽是国内唯一全栈自研混动 ECU 的车企，自研方案在调校、效率和适配性上优于外采，欧洲即使加税，含混动在内的新能源产品年销量已接近 40 万辆。 中国新能源渗透率突破 70%，MG 面向年轻群体，年轻人更偏好新能源，且中国是全球新能源主战场、最大市场、最懂客户、供应链最全，所以 MG 要把精力聚焦新能源。",
+        "time": "10:48",
+        "title": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源",
+        "summary": "日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回 2025 年 5 月 1 日至 2026 年 7 月 31 日期间制造的部分 PISEN 牌移动电源， 六款产品共计 11,860 个。 IT之家了解到，本次召回范围内的移动电源，由于部分产品设计裕度不足、生产制造偏差等原因， 极少数产品在使用过程中可能出现过热现象，极端场景下存在安全隐患。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/998.htm"
+        "url": "https://www.ithome.com/1/034/072.htm"
       },
       {
-        "time": "19:26",
-        "title": "蔚来江苏第 500 座换电站投运，充换电覆盖全省 95 个行政区县",
-        "summary": "蔚来今日宣布，随着「蔚来换电站｜南通海门区政务服务中心」投入运营，蔚来公司在江苏累计投入运营换电站 500 座。 截至目前，江苏蔚来换电站累计换电服务已突破 1,950 万次， 占全国换电总量约 14.77%。2026 年 1—10 月，蔚来公司江苏市场销量高速增长，同比增长 59.8%。 据官方透露，500 座换电站的背后，是蔚来公司对江苏充换电网络的持续投入。2024 年 12 月 30 日实现江苏换电县县通，2025 年 3 月 31 日实现江苏充电县县通， 充换电服务覆盖全省 95 个行政区县；",
+        "time": "10:10",
+        "title": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距",
+        "summary": "据韩媒《电子新闻》报道，现代汽车集团副会长张在勋提出，要在 3 年内尽可能缩小与中国车企的成本差距。 张在勋 27 日在 2026 广州国际车展上说：“据我们估算，与中国车企的成本差距在 30% 左右。未来 3 年内，我们必须尽可能缩小差距。从配置到标准， 不全面改变就无法取胜，我们一直抱着这样的决心开展工作。” 在本届广州车展上，现代汽车发布了面向中国市场开发的小型 SUV“艾尼氪水星”概念车。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/984.htm"
+        "url": "https://www.ithome.com/1/034/066.htm"
       },
       {
-        "time": "18:53",
-        "title": "本田在中国首款搭载高阶智驾辅助系统车型，全新一代混动冠道官宣搭载 Momenta R7",
-        "summary": "本田集团与 Momenta 打造的首款车型全新一代冠道在广州车展正式亮相。 车展现场，广汽本田汽车有限公司副总经理林志斌首次对外官宣合作，作为本田在中国市场首款搭载高阶智能驾驶辅助系统的车型，全新一代混动冠道首次搭载 Momenta R7 世界模型高阶智能辅助驾驶系统。 据介绍，全新一代冠道搭载 Honda Hybrid 新一代混动系统，可智能切换纯电、混动、直驱三大模式，整车燃油经济性提升 10%，满油状态比上一代混动多跑 120 公里。",
+        "time": "09:23",
+        "title": "联想带来 ThinkBook 14 / 16 G10 IWC 笔电，采用第 3 代英特尔酷睿处理器",
+        "summary": "据联想 (Lenovo) 官方 PSREF 网站更新，这家企业近期推出了采用第 3 代英特尔酷睿处理器 \" Wildcat Lake \" 的 ThinkBook 14 / 16 G10 IWC 商务笔记本电脑。 ▲ ThinkBook 14 G10 IWC 两款机型均提供 1 个 DDR5-5600 的 SO-DIMM 内存插槽、 1 个 PCIe Gen4 ×4 的 M.2 2280 盘位，提供 2 个 USB-C 20Gbps 全功能、 2 个 USB-A 5Gbps、HDMI 2.1 (TMDS)、3.5mm 二合一音频插孔、1GbE RJ-45、SD 读卡器。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/981.htm"
+        "url": "https://www.ithome.com/1/034/057.htm"
       },
       {
-        "time": "18:20",
-        "title": "网友反馈 OSTA O1 Pro 华为商城断货，星芒刘赫回应“在补货了，这两天整的鸡飞狗跳”",
-        "summary": "首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍有网友昨日在刘赫微博评论区反馈，领取补贴想在华为商城购买新机时，却遇到了断货问题。对此，刘赫当晚回应称：“在补货了，这两天整的鸡飞狗跳...” 截至发文， 华为星芒 OSTA O1 Pro 手机在华为商城、京东等平台均可正常购买，支持现货发货、至高 12 期 0 分期利息。",
+        "time": "09:22",
+        "title": "华为乾崑智驾生活圈官宣将支持全国 40 万个停车场便捷缴费，预计今年年底实现",
+        "summary": "华为智能汽车解决方案 BU 官方微博发布视频，回顾了华为智能汽车解决方案 BU CEO 在 2026 华为乾崑生态大会上的讲话。 靳玉志宣布，华为乾崑和生态伙伴打造的乾崑智驾生活圈预计今年年底， 将支持全国 40 万个停车场的便捷缴费。 手机和车机都能支付，出停车场时不用到处找缴费码。 1 万家洗车店可以提前预约服务，不用排队，用车更轻松。 支持 230 万根充电桩，在出发前可以查看充电车位状态，还能提前绑定账号，到了车位就能充，充完自动扣费。",
         "source": "IT之家",
         "tags": [
           "汽车",
           "IT之家"
         ],
-        "url": "https://www.ithome.com/1/033/976.htm"
+        "url": "https://www.ithome.com/1/034/055.htm"
       }
     ],
     "game": [
       {
+        "time": "11:30",
+        "title": "看BLG夺冠治愈坏情绪，玩《团战经理2》治愈低血压",
+        "summary": "本期主播：蛋挞、小朱、野人先给超游的好朋友知乎游戏吆喝一声～ 12月4号北京和12月6号上海有知名游戏制作人的分享活动～ 想报名的话去知乎搜“游戏制作人大师课”～ BLG夺冠这事儿超游还是挺关注的，之前超播报版块还在稳定更新的时候也没少聊，尤其是小朱和野人，算是电竞赛事很忠实的观众了，现在每周一更又恰逢主播有大作在玩儿，这个选题只能给大作让位了。 除了BLG夺冠，这次蛋老师也带来了《团战经理2》～因为游戏本身体量较小，游戏本来也很难展开撑满一期周六常规节目，所以就跟BLG夺冠拼个盘～并非凑数和仓促结束，望评论区勿喷～ 评论点赞转发订阅就是对超游的最大支。",
+        "source": "机核",
+        "tags": [
+          "游戏",
+          "机核"
+        ],
+        "url": "https://www.gcores.com/radios/222884"
+      },
+      {
         "time": "23:00",
         "title": "美国的BUG，核周报 11.28",
-        "summary": "6 小时前发布于 Gadio News机核从2010年开始一直致力于分享游戏玩家的生活，以及深入探讨游戏相关的文化。我们开发原创的播客以及视频节目，一直在不断寻找民间高质量的内容创作者。我们坚信游戏不止是游戏，游戏中包含的科学，文化，历史等各个层面的知识和故事，它们同时也会辐射到二次元甚至电影的领域，这些内容非常值得分享给热爱游戏的您。增值电信业务经营许可证京B2-20191060京ICP备17068232号-1网络文化经营许可证京网文[2024]1733-082号京公网安备 11010502036937号出版物经营许可证新出发京零字第朝260115号联系我们 / CONTACT US 投稿须知用户协议隐私政策社区规定工作招聘Copyright © 2009 - 2024 GAMECORES. All Rights Reserve。",
+        "summary": "14 小时前发布于 Gadio News共 138 条评论热门最新时刻机核从2010年开始一直致力于分享游戏玩家的生活，以及深入探讨游戏相关的文化。我们开发原创的播客以及视频节目，一直在不断寻找民间高质量的内容创作者。我们坚信游戏不止是游戏，游戏中包含的科学，文化，历史等各个层面的知识和故事，它们同时也会辐射到二次元甚至电影的领域，这些内容非常值得分享给热爱游戏的您。增值电信业务经营许可证京B2-20191060京ICP备17068232号-1网络文化经营许可证京网文[2024]1733-082号京公网安备 11010502036937号出版物经营许可证新出发京零字第朝260115号联系我们 / CONTACT US 投稿须知用户协议隐私政策社区规定工作招聘Copyright © 2009 - 2024 GAMECORES. All Rights Reserve。",
         "source": "机核",
         "tags": [
           "游戏",
@@ -2122,20 +2143,42 @@
           "机核"
         ],
         "url": "https://www.gcores.com/radios/222853"
-      },
-      {
-        "time": "15:07",
-        "title": "合作经营模拟《鲨鱼超市》今日正式发售",
-        "summary": "《鲨鱼超市》今日正式发售！这款由stre1itzia与Andryash联合开发、Polden Publishing发行的多人合作经营模拟游戏，已于北京时间11月27日0:00在Steam正式解锁，支持最多4人在线组队。原价42元，首发8折特惠。售价21.39元的支持者礼包同步上线，内含3款外观皮肤。 珊瑚礁旁有一家破旧的水下超市，它的新主人有牙齿，也戴海豚面具。你和朋友们化身伪装成友好海豚的鲨鱼，一边招呼懵懂的小鱼顾客，一边在暗处计划另一件事。",
-        "source": "机核",
-        "tags": [
-          "游戏",
-          "机核"
-        ],
-        "url": "https://www.gcores.com/articles/222848"
       }
     ],
     "culture": [
+      {
+        "time": "13:17",
+        "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+        "summary": "中新网广州11月29日电 (记者孙秋霞)2026花地文学榜年度盛典28日在位于广州荔湾区的“船台1914”举行，刘震云、鲁敏、刘年、谢冕、南帆、刘楚昕分获2026花地文学榜年度作家(作品)，陈子善、地娜·斯拉木、胡安焉、钟淑如、吴欢作品获评为“年度花地精品”。本次活动由羊城晚报报业集团(羊城晚报社)、广州市荔湾区人民政府主办。自2013年以来，花地文学榜遴选佳作、致敬原创，淘选出王蒙、莫言、贾平凹、张炜、冯骥才、韩少功、迟子建、徐则臣、李娟等名家新秀的年度佳作，见证名家的深耕与新锐的破土。",
+        "source": "中国新闻网",
+        "tags": [
+          "文化",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml"
+      },
+      {
+        "time": "10:59",
+        "title": "星火照亮征程军旅舞剧《我是一个兵》南昌首演",
+        "summary": "中新网南昌11月29日电 (记者李韵涵)28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧以少共国际师英雄部队为创作蓝本，聚焦少年战士在烽火岁月中的淬炼成长，用舞蹈艺术诠释强军精神。“我们没有把这些少年写成天生的英雄，而是将他们如何在战火中用血肉之躯践行信仰，以青春之志成长为民族脊梁，演绎成《我是一个兵》。”江西文演集团党委书记、董事长徐光华表示，该剧让少共国际师从史料里走进剧场、走进大众，让革命历史可感可知、红色文化浸润人心。",
+        "source": "中国新闻网",
+        "tags": [
+          "文化",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml"
+      },
+      {
+        "time": "09:55",
+        "title": "历时10年编纂 《岭南园林》丛书出版发布",
+        "summary": "中新网广州11月29日电 (记者程景伟)《岭南园林》丛书新书发布、岭南园林学术活动暨2026年中国城市规划年会绿美广州分会场活动28日在广州市云溪植物园举办。新书发布活动由广东园林学会、《岭南园林》丛书编委会联合主办。由岭南地区数十位专家凝聚智慧、反复打磨，历时10年精心编纂的《岭南园林》丛书近日正式出版。丛书系统梳理了岭南园林的发展脉络、造园思想、营造技艺，全面总结保护、传承与创新的实践经验，既有史料积淀，也有当代思考，为行业研究、技艺传承、文化普及提供了重要支撑，是一本读得懂、传得下去的岭南园林典籍。",
+        "source": "中国新闻网",
+        "tags": [
+          "文化",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739500.shtml"
+      },
       {
         "time": "21:14",
         "title": "“丝路传韵”海丝艺术展在福州闽江之心启幕",
@@ -2212,46 +2255,35 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739337.shtml"
-      },
-      {
-        "time": "18:05",
-        "title": "网络文化综艺《非遗之城·守护季》研讨会举行",
-        "summary": "中新网北京11月28日电 (记者高凯)由国家广播电视总局网络视听节目管理司指导、中国电视艺术委员会主办的网络文化综艺《非遗之城·守护季》研讨会日前在京举行。网络文化综艺《非遗之城·守护季》以“一城双非遗”为框架，通过嘉宾拜师学艺、实地寻访，串联起文物、烟火与传承故事。会上，《非遗之城·守护季》主创代表，优酷人文纪实总经理、节目总制片人王晓楠表示，在非遗题材已被广泛表现的情况下，节目仍选择这一选题，是希望深究非遗如何走进生活，追问什么样的审美、精神和民族智慧能够穿越时间。",
-        "source": "中国新闻网",
-        "tags": [
-          "文化",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739317.shtml"
-      },
-      {
-        "time": "17:59",
-        "title": "中国艺术研究院第四届学术提名发布涵盖戏曲、音乐、美术、红学和舞蹈",
-        "summary": "中新网北京11月28日电 (记者应妮)中国艺术研究院第四届学术提名活动发布仪式27日在京举办。本届学术提名活动共发布张庚戏曲学术提名、杨荫浏音乐学术提名、王朝闻美术学术提名、冯其庸红学学术提名、吴晓邦舞蹈学术提名5个子项，共计35项学术提名。中国艺术研究院院长周庆富表示，以先贤命名学术提名活动，就是为了更好地传承他们心系中华优秀传统文化的伟大情怀，弘扬他们理论联系实际的优良学风，用优秀理论和实践成果引领学术风向、加强交流互鉴、汇聚学术力量。",
-        "source": "中国新闻网",
-        "tags": [
-          "文化",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739313.shtml"
-      },
-      {
-        "time": "17:08",
-        "title": "俄罗斯电影艺术交流周在福州启幕三项合作签约",
-        "summary": "视频：俄罗斯电影艺术交流周福州启幕 7部俄罗斯影片集中展映来源：中国新闻网中新社福州11月28日电 (叶秋云)作为2026年海上丝绸之路国际文化旅游节的重要活动，俄罗斯电影艺术交流周28日在福州启幕。启动仪式上，三项中俄电影合作项目签约落地。俄罗斯驻华大使馆参赞、北京俄罗斯文化中心主任吴丹娜在致辞中表示，俄中电影中互现对方国家演员已不鲜见，说明两国文化对话“生动而自然”。她期待未来有更多俄中合拍影片诞生，以真诚鲜活的表达同时打动两国观众。",
-        "source": "中国新闻网",
-        "tags": [
-          "文化",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739292.shtml"
       }
     ],
     "monthly": [
       {
+        "time": "11-29",
+        "title": "歼-35A将首次真机静态展示！释放怎样的信号？",
+        "summary": "一架银灰色歼-35A昨天(28日)平稳降落在珠海金湾机场，它将在第十六届中国国际航空航天博览会(中国航展)上，首次以真机形式亮相1号馆航空工业集团展台中央。两年前的第十五届中国航展上，我国自主研制的新一代中型隐身多用途战斗机歼-35A首次公开亮相，精彩完成飞行展示。从“惊鸿一瞥”到走上展台，歼-35A近距离展示释放怎样信号？从惊鸿一瞥到近观真机歼-20用了近9年先进隐身战斗机在航展上的亮相，通常要经过概念发布→模型展示→飞行表演→静态展示等过程。",
+        "source": "中国新闻网",
+        "tags": [
+          "近一月回顾",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml"
+      },
+      {
+        "time": "11-29",
+        "title": "加快培育新材料领域人才力量",
+        "summary": "新材料产业是战略性、基础性产业。近年来，我国高度重视新材料产业的发展，目前已建成完整的新材料体系，产业规模全球第一。同时，多项新材料技术实现从“跟跑”到“并跑”甚至“领跑”的转变。这些成绩的背后，离不开众多新材料领域人才的共同努力。“十五五”期间，加快培育新材料领域人才力量，不能沿用一般性人才培养的惯性思维，而要紧扣“战略性”与“基础性”的双重定位，在总结特色培育路径、直面人才培育的现实挑战、构建覆盖人才成长的支撑体系中统筹推进，使人才链真正嵌入产业链与创新链的关节处。",
+        "source": "中国新闻网",
+        "tags": [
+          "近一月回顾",
+          "中国新闻网"
+        ],
+        "url": "https://www.chinanews.com.cn/ll/2026/11-29/10739549.shtml"
+      },
+      {
         "time": "11-26",
         "title": "两名意大利公民在伊朗无人机袭击科威特事件中身亡",
-        "summary": "科威特军方发言人26日证实，两名意大利公民在当天伊朗无人机袭击科威特事件中受伤，后不治身亡。2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？英国试图打开“脱欧”后的贸易枷锁中新网评：三只松鼠不应拿“临时”当挡箭牌中新网评：直播间摆茅台卖杂牌，谁在装睡？国产大邮轮落子广州大船经济何以成势为何要打穿天山建隧道？独库公路“姊妹线”有什么独特之处？",
+        "summary": "科威特军方发言人26日证实，两名意大利公民在当天伊朗无人机袭击科威特事件中受伤，后不治身亡。“考生雇人假报名挤走对手”，“公考围岗”如何治？2027国考今日开考：345万人报名过审，报录比97：1地上收订单，天上等2028，特斯拉“飞车”秀给谁看？英国试图打开“脱欧”后的贸易枷锁中新网评：三只松鼠不应拿“临时”当挡箭牌中新网评：直播间摆茅台卖杂牌，谁在装睡？国产大邮轮落子广州大船经济何以成势为何要打穿天山建隧道？",
         "source": "中国新闻网",
         "tags": [
           "近一月回顾",
@@ -2335,28 +2367,6 @@
           "中国新闻网"
         ],
         "url": "https://www.chinanews.com.cn/gn/2026/11-23/10736714.shtml"
-      },
-      {
-        "time": "11-23",
-        "title": "张利忠：对接东盟市场实际需求，助力各类市场主体发掘合作商机",
-        "summary": "视频：2026中国—东盟周开幕共商合作发展来源：中国新闻网中新网重庆11月23日电 (程春雨谢艺观)“放眼当下，世界变局加速演进，中国—东盟合作外部环境发生深刻变化。中国—东盟合作逆势而上，取得诸多令人振奋的成果。事实表明，越是形势复杂，越需要东盟和中国携手奋进，团结自强，共同维护地区和平稳定，为全球发展注入确定性。” -->中国—东盟中心秘书长张利忠11月23日在2026中国—东盟周期间如是表示。",
-        "source": "中国新闻网",
-        "tags": [
-          "近一月回顾",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-23/10736720.shtml"
-      },
-      {
-        "time": "11-23",
-        "title": "今年10月欧盟油价同比增长近三成",
-        "summary": "中新社布鲁塞尔11月23日电 (记者德永健)欧盟统计局23日公布的数据显示，今年10月欧盟油价继续保持高位，燃油和润滑油价格同比增长近三成。数据显示，今年10月，欧盟燃油和润滑油价格较2025年10月增长29.5%。与今年8月和9月相比，19个欧盟成员国燃油和润滑油价格同比涨幅扩大。具体而言，今年10月爱沙尼亚燃油和润滑油价格同比增长44.1%，在欧盟成员国中涨幅最高，其次是保加利亚和立陶宛，今年10月燃油和润滑油价格同比分别增长42.8%和42.3%，另有11个欧盟成员国燃油和润滑油价格同比涨幅超过30%。",
-        "source": "中国新闻网",
-        "tags": [
-          "近一月回顾",
-          "中国新闻网"
-        ],
-        "url": "https://www.chinanews.com.cn/cj/2026/11-23/10736716.shtml"
       }
     ]
   }
